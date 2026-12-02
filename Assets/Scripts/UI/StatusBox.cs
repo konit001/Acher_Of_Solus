@@ -34,7 +34,6 @@ public class StatusBox : MonoBehaviour, IPointerClickHandler
             return;
         }
         SetStatUI(StatusType.Health, currentPlayerStats.maxHealth);
-        SetStatUI(StatusType.Stamina, currentPlayerStats.stamina);
         SetStatUI(StatusType.Attack, currentPlayerStats.baseAttack);
         SetStatUI(StatusType.ElementalBonus, currentPlayerStats.ElementalBonus);
         SetStatUI(StatusType.CritRate, currentPlayerStats.CritRate, "{0}%");
@@ -43,21 +42,27 @@ public class StatusBox : MonoBehaviour, IPointerClickHandler
     }
     private void SetStatUI(StatusType type, float value, string format = "{0}")
     {
-        var query = from ui in statusUIList
-                    where ui.statusType == type
-                    select ui;
+        StatUIEntry entry = statusUIList.FirstOrDefault(e => e.statusType == type);
+        if (entry == null || entry.statusAmount == null) return;
 
-        StatUIEntry entry = query.FirstOrDefault();
-        if (entry != null && entry.statusAmount != null)
+        float baseValue = currentPlayerStats.GetBase(type);
+        float bonus = currentPlayerStats.GetBonus(type);
+
+        string text = string.Format(format, baseValue.ToString("0.##"));
+        if (bonus != 0f)
         {
-            entry.statusAmount.text = string.Format(format, value.ToString("0.##"));
+            text += (bonus > 0f ? " + " : " - ") + string.Format(format, Mathf.Abs(bonus).ToString("0.##"));
         }
+
+        entry.statusAmount.text = text;
     }
 
     private void OnEnable()
     {
-        if (currentPlayerStats != null)
-            currentPlayerStats.OnStatusUpdated += UpdateTextStatusAmount;
+        if (currentPlayerStats == null) return;
+
+        currentPlayerStats.OnStatusUpdated += UpdateTextStatusAmount;
+        UpdateTextStatusAmount();
     }
 
     private void OnDisable()

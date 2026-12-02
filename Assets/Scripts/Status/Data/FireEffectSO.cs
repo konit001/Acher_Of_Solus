@@ -8,7 +8,7 @@ public class FireEffectSO : StatusEffectSO
         IDamageable damageable = target.GetComponent<IDamageable>();
         if (damageable == null) return;
 
-        float damagePerTick = GetStatValue(StatusType.Health); // flat damage, not a percent
+        float damagePerTick = GetStatValue(StatusType.Health);
         damageable.TakeDamage(damagePerTick * instance.stackCount);
     }
 }

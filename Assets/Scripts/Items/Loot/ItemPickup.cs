@@ -3,14 +3,11 @@ using UnityEngine;
 public class ItemPickup : MonoBehaviour, IInteractable
 {
     public BaseItemData itemData;
-    private CoinManager coinManager;
-    public void Setup(BaseItemData item)
+    public int amount = 1;
+    public void Setup(BaseItemData item , int amount = 1)
     {
         itemData = item;
-    }
-    void Start()
-    {
-        coinManager = FindFirstObjectByType<CoinManager>();
+        this.amount = amount;
     }
     void OnTriggerEnter2D(Collider2D other)
     {
@@ -19,7 +16,6 @@ public class ItemPickup : MonoBehaviour, IInteractable
             Collect();
         }
     }
-
     public void OnInteract(GameObject interactor)
     {
         if(itemData.itemType != ItemType.Coin && !itemData.autoCollect)
@@ -32,10 +28,9 @@ public class ItemPickup : MonoBehaviour, IInteractable
     {
         if(itemData.itemType == ItemType.Coin)
         {
-            coinManager.AddCoin();
             audioManager.Instance.PlayeSFX("Coin");
         }
-        UiManager.instance.CollectItem(itemData);
+        ItemHub.instance.Add(itemData , amount);
         Destroy(gameObject);
     }
 }

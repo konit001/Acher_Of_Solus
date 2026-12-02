@@ -1,0 +1,12 @@
+{
+  "dialogues": [
+    {
+      "id": "npc01_intro",
+      "lines": [
+        { "speaker": "player", "text": "Hi" },
+        { "speaker": "player",     "text": "Who are you" },
+        { "speaker": "test",     "text": "You" }
+      ]
+    }
+  ]
+}

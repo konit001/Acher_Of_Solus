@@ -8,7 +8,6 @@ public abstract class Core : MonoBehaviour
     public stateMacines stateMacines;
     public stateMacines AdditiveMachine;
 
-    [Header("Child States (auto-detected, read-only)")]
     [SerializeField] protected State[] childStates;
 
     public void setupInstances()
@@ -27,8 +26,19 @@ public abstract class Core : MonoBehaviour
             state.macine = (state.layer == StateLayer.Base) ? stateMacines : AdditiveMachine;
         }
     }
-
-    // ให้เห็นค่าอัปเดตใน Inspector ทันทีตอนแก้ hierarchy/priority ใน Editor (ไม่ต้องกด Play)
+    
+    protected virtual void selectState()
+    {
+        foreach (State s in childStates)
+        {
+            if (s.CanEnter())
+            {
+                stateMacines.set(s);
+                return;
+            }
+        }
+    }
+    
     protected virtual void OnValidate()
     {
         childStates = GetSortedChildStates();

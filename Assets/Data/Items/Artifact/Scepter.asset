@@ -12,16 +12,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3b2c88728263ce74686cbc5d14f83443, type: 3}
   m_Name: Scepter
   m_EditorClassIdentifier: Assembly-CSharp::artifactData
-  itemName: 
-  description: 
-  itemType: 3
+  itemName: Scepter (for test)
+  description: for test
+  itemType: 2
   itemImage: {fileID: 21300000, guid: 34c20560159d77a46b24c9f39ac2e0c6, type: 3}
-  artifactType: 3
-  rarity: 0
-  EffectDescription: 
-  maxHealth: {x: 1, y: 5}
-  baseAttack: {x: 1, y: 5}
-  ElementalBonus: {x: 1, y: 5}
-  CritRate: {x: 1, y: 5}
-  CritDamage: {x: 1, y: 5}
-  Defend: {x: 1, y: 5}
+  autoCollect: 0
+  _ArtifactType: 3
+  _ArtifactDescription: 'for test: +10 Elemental Bonus, +3 Luck, +2 Defend'
+  _maxHealth: 0
+  _baseAttack: 0
+  _ElementalBonus: 10
+  _CritRate: 0
+  _CritDamage: 0
+  _Defend: 2
+  _Luck: 3

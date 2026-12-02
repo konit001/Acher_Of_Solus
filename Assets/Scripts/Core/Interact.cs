@@ -3,6 +3,7 @@ using Player.Input;
 
 public class Interact : MonoBehaviour
 {
+    public static Interact instance;
     public bool canInteract;
     public float radius;
     public LayerMask interactLayer;
@@ -12,8 +13,12 @@ public class Interact : MonoBehaviour
     public Vector3 promptOffset = Vector3.up;
 
     private GameObject activePrompt;
-    private Collider2D currentTarget;
-
+    [HideInInspector] public Collider2D currentTarget;
+    void Awake()
+    {
+        if (instance == null) instance = this;
+        else Destroy(gameObject);
+    }
     void Update()
     {
         currentTarget = FindNearestInteractable();

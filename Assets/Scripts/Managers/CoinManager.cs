@@ -4,12 +4,13 @@ using TMPro;
 public class CoinManager : MonoBehaviour
 {
     public static CoinManager instance;
-
     public int CoinCount;
     private int MaxCoinCount = 999;
-    public TextMeshProUGUI coinText;
 
-    // ยิงทุกครั้งที่เหรียญเปลี่ยน — ให้ปุ่ม Upgrade ในแผง Equipment รีเฟรชสถานะตาม
+    [Header("HUD")]
+    public TextMeshProUGUI coinHudText;
+    [Header("menu UI")]
+    public TextMeshProUGUI[] coinMenuText;
     public event System.Action OnCoinChanged;
 
     void Awake()
@@ -23,7 +24,7 @@ public class CoinManager : MonoBehaviour
         CoinCount = 0;
         UpdateUI();
     }
-    public void AddCoin(int amount = 1)
+    public void AddCoin(int amount)
     {
         CoinCount += amount;
         CoinCount = Mathf.Clamp(CoinCount, 0, MaxCoinCount);
@@ -46,9 +47,10 @@ public class CoinManager : MonoBehaviour
 
     private void UpdateUI()
     {
-        if (coinText != null)
+        coinHudText.text = CoinCount.ToString();
+        foreach (TextMeshProUGUI menuText in coinMenuText)
         {
-            coinText.text = CoinCount.ToString();
+            menuText.text = coinHudText.text;
         }
     }
 }

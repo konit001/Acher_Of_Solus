@@ -12,32 +12,31 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e3b74185688dbc04a9bb7cbd40b3b72b, type: 3}
   m_Name: _MegaBlast
   m_EditorClassIdentifier: Assembly-CSharp::ActiveSkillData
-  skillId: 1000
   skillName: MegaBlast
   description: 
-  tier: 0
   icon: {fileID: 21300000, guid: c9938d124260c1745b163e76772ab8d0, type: 3}
-  requiredPreviousSkill: {fileID: 0}
-  skillPointCost: 0
-  skillType: 1
+  skillType: 0
   elementType: 1
-  cooldown: 2
-  damageMultiplier: 1.5
   baseDamage: 40
-  meleeStats:
-    hitBoxSize: {x: 0, y: 0}
-    meleeRange: 0
-    knockbackForce: 0
-  rangedStats:
+  wave:
     projectilePrefab: {fileID: 7692125290546511984, guid: 5befbd922801ddf4890e69ba86fd4eab, type: 3}
-    projectileSpeed: 100
-    projectileLifeTime: 5
-    projectileCount: 5
+    speed: 100
+    lifeTime: 1
+    count: 1
     targetLayers:
       serializedVersion: 2
       m_Bits: 128
-  effectRadius: 0
-  buffEffect: {fileID: 0}
+  area:
+    radius: 0
+    duration: 0
+    tickInterval: 0
+  stages:
+  - requiredLevel: 1
+    damageMultiplier: 2
+    cooldown: 5
+  - requiredLevel: 5
+    damageMultiplier: 100
+    cooldown: 2
   castAnim: {fileID: 7400000, guid: 7e213453021e1824c879bd39764725c7, type: 2}
   castEffectPrefab: {fileID: 0}
   hitEffectPrefab: {fileID: 0}

@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f96a7a0cc22f44e4d9b31370ee19fb11, type: 3}
   m_Name: Test
   m_EditorClassIdentifier: Assembly-CSharp::materialData
-  itemName: 
-  description: 
+  itemName: Test
+  description: For Test Only
   itemType: 1
   itemImage: {fileID: 21300000, guid: 91d5afc128685574c811a90e0a460a65, type: 3}
   autoCollect: 1

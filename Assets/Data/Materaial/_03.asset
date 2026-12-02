@@ -14,5 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::materialData
   itemName: 03
   description: 
-  itemType: 1
+  itemType: 4
   itemImage: {fileID: 49250539, guid: 878307a56a5fc1c4cb986abbfa68ac94, type: 3}
+  autoCollect: 0

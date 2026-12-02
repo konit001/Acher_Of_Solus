@@ -25,7 +25,6 @@ public abstract class StatusEffectSO : ScriptableObject
     public GameObject vfxPrefab;
 
     public abstract void OnTick(GameObject target, ActiveStatusEffect instance);
-
     public virtual void OnApply(GameObject target, ActiveStatusEffect instance) { }
     public virtual void OnRemove(GameObject target, ActiveStatusEffect instance) { }
     public virtual void OnEffectUpdate(GameObject target, ActiveStatusEffect instance, float deltaTime) { }

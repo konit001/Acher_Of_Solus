@@ -15,8 +15,9 @@ MonoBehaviour:
   characterName: 
   description: 
   enemyType: 0
-  elementType: 4
+  elementType: 1
   ExpReward: 10000
+  isBoss: 0
   maxHealth: 999999
   basespeed: 0
   stamina: 0
@@ -24,6 +25,7 @@ MonoBehaviour:
   ElementalBonus: 0
   CritRate: 0
   CritDamage: 0
+  Luck: 0
   Defend: 0
   ResistanceDamage: 0
   ElementalResistance: 0

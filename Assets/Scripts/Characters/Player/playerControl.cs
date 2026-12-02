@@ -28,16 +28,15 @@ public class playerControl : MonoBehaviour, IMoveSpeedModifiable
     [Header("Attack")]
     public PlayerAttack attackScript;
 
-    [Header("Skills")]
-    public SkillCaster skillCaster;
+    // [Header("Skills")]
+    // public SkillCaster skillCaster;
 
     [Header("Status Flags")]
     public bool isFacingRight;
     public bool canDash { get; private set; }
     public bool isDashing { get; private set; }
-    public bool isAttacking => attackScript != null && attackScript.isAttacking;
-    public bool isShooting => attackScript != null && attackScript.isShooting;
-    public bool isCasting => skillCaster != null && skillCaster.isCasting;
+    public bool isAttacking => attackScript != null && attackScript.IsBusy;   // อาวุธชนิดไหนก็ได้ที่กำลังโจมตี/คูลดาวน์
+    // public bool isCasting => skillCaster != null && skillCaster.isCasting;
     public Vector2 aimDirection { get; private set; } = Vector2.right;
 
     [Header("Look Settings")]
@@ -48,47 +47,41 @@ public class playerControl : MonoBehaviour, IMoveSpeedModifiable
 
     private float currentVisualZ = 0f;
     private float shootHoldTimer = 0f;
-    private bool wasShooting = false;
-    private bool isAiming = false; // isAttacking || isShooting || ยังอยู่ในช่วง hold หลังยิง - ใช้จุดเดียวกันทั้งสคริปต์
+    private bool wasAttacking = false;
+    private bool isAiming = false;
 
-    #region Unity Methods
+    [Header("Speed Stats")]
+    public float acceleration = 6f;
+    public float maxSpeed = 12f;
+    public float deceleration = 2f;
+
+    [Space(10)]
+    [Header("Dash")]
+    public float dashSpeed = 45f;
+    public float dashDuration = 0.2f;
+    public float dashCooldown = 0.4f;
 
     void Awake()
     {
-        if (instance == null)
-        {
-            instance = this;
-        }
-        else
-        {
-            Destroy(gameObject);
-        }
+        if (instance == null) instance = this;
+        else Destroy(gameObject);
     }
     public void Start()
     {
         canDash = true;
-        // ตั้ง scale เริ่มต้นให้ตรงกับ isFacingRight ที่ตั้งไว้ใน inspector
         ApplyFacingScale();
     }
 
     private void Update()
     {
         UpdateAimState();
-
-
-
-        // ต้องหันตัวตามทิศเล็งก่อน แล้วค่อยคำนวณ tilt ทีหลัง
-        // ไม่งั้น Rotate() จะใช้ isFacingRight ของเฟรมก่อนหน้าซึ่งอาจไม่ตรงกับ aimDirection ปัจจุบัน
-        if (isAiming)
-        {
-            FaceAimDirection();
-        }
+        if (isAiming) FaceAimDirection();
 
         Rotate();
 
         if (isDashing) return;
 
-        if (userInput.instance.sprintInput && canDash)
+        if (userInput.instance.dashInput && canDash)
         {
             StartCoroutine(dash());
         }
@@ -96,18 +89,9 @@ public class playerControl : MonoBehaviour, IMoveSpeedModifiable
 
     private void FixedUpdate()
     {
-        if (isDashing) return;
-
-        move();
-        if (!isAiming)
-        {
-            flip();
-        }
+        if (isDashing) return; move();
+        if (!isAiming) flip();
     }
-
-    #endregion
-
-    #region Movement & Look Logic
 
     public void move()
     {
@@ -115,14 +99,14 @@ public class playerControl : MonoBehaviour, IMoveSpeedModifiable
 
         if (inputDir.sqrMagnitude > 0.01f)
         {
-            Vector2 targetVelocity = inputDir * playerStats.maxSpeed * moveSpeedMultiplier;
-            float t = 1f - Mathf.Exp(-playerStats.acceleration * Time.fixedDeltaTime);
+            Vector2 targetVelocity = inputDir * maxSpeed * moveSpeedMultiplier;
+            float t = 1f - Mathf.Exp(-acceleration * Time.fixedDeltaTime);
             rb.linearVelocity = Vector2.Lerp(rb.linearVelocity, targetVelocity, t);
             rb.linearDamping = 0f;
         }
         else
         {
-            rb.linearDamping = playerStats.deceleration;
+            rb.linearDamping = deceleration;
         }
 
         currentSpeed = rb.linearVelocity.magnitude;
@@ -138,13 +122,11 @@ public class playerControl : MonoBehaviour, IMoveSpeedModifiable
 
     public void FaceAimDirection()
     {
-        if (Mathf.Abs(aimDirection.x) <= 0.01f) return; // เมาส์อยู่แนวตั้งพอดี ไม่ต้องหัน
+        if (Mathf.Abs(aimDirection.x) <= 0.01f) return;
 
         SetFacing(aimDirection.x > 0f);
     }
 
-    // รวม flip() เดิมกับ SetFacing() เดิมไว้ที่เดียว ใช้ localScale.x ในการพลิกตัว (instant flip)
-    // attackPoint เป็นลูกของ visualTransform อยู่แล้ว จึงพลิกตามอัตโนมัติ ไม่ต้องจัดการตำแหน่งแยก
     public void SetFacing(bool faceRight)
     {
         if (faceRight == isFacingRight) return;
@@ -164,8 +146,6 @@ public class playerControl : MonoBehaviour, IMoveSpeedModifiable
         visualTransform.localScale = scale;
     }
 
-    // เดิมคือ Z-tilt part ของ updateVisualTilt() - ส่วน yaw/snap logic ถูกตัดออกทั้งหมด
-    // เพราะการหันตัวตอนนี้ใช้ localScale flip แทน ไม่ต้องหมุน yaw อีกต่อไป
     private void Rotate()
     {
         if (visualTransform == null) return;
@@ -179,10 +159,9 @@ public class playerControl : MonoBehaviour, IMoveSpeedModifiable
         }
         else
         {
-            float speedRatio = Mathf.Clamp01(rb.linearVelocity.magnitude / playerStats.maxSpeed);
+            float speedRatio = Mathf.Clamp01(rb.linearVelocity.magnitude / maxSpeed);
             float verticalInput = rb.linearVelocity.y;
 
-            // นำทิศทางการหันหน้ามาคูณ เพื่อกลับองศาตอนหันซ้าย
             float faceDirectionMultiplier = isFacingRight ? 1f : -1f;
             targetZ = Mathf.Clamp(verticalInput, -1f, 1f) * maxTiltAngle * speedRatio * faceDirectionMultiplier;
         }
@@ -193,23 +172,22 @@ public class playerControl : MonoBehaviour, IMoveSpeedModifiable
         visualTransform.localRotation = Quaternion.Euler(0f, 0f, currentVisualZ);
     }
 
-    // รวม updateAimDirection() เดิมกับ UpdateAimState() เดิมไว้ที่เดียว
-    // เรียกครั้งเดียวต้นเฟรม จัดการทั้ง isAiming/shootHoldTimer และคำนวณ aimDirection จากเมาส์
-    // (ข้าม aimDirection ระหว่างที่ isAiming อยู่ เหมือนเดิม)
     private void UpdateAimState()
     {
-        if (wasShooting && !isShooting)
+        // เพิ่งโจมตีเสร็จ: ค้างท่าเล็งต่ออีกครู่
+        if (wasAttacking && !isAttacking)
         {
             shootHoldTimer = shootAimHoldTime;
         }
-        wasShooting = isShooting;
+        wasAttacking = isAttacking;
 
         if (shootHoldTimer > 0f)
         {
             shootHoldTimer -= Time.deltaTime;
         }
 
-        isAiming = isAttacking || isShooting || isCasting || shootHoldTimer > 0f;
+        // isCasting ยังไม่รวม เพราะสกิลยังไม่ได้เขียนใหม่
+        isAiming = isAttacking || shootHoldTimer > 0f;
 
         if (isAiming || mainCamera == null) return;
 
@@ -223,10 +201,6 @@ public class playerControl : MonoBehaviour, IMoveSpeedModifiable
             aimDirection = dir.normalized;
         }
     }
-
-    #endregion
-
-    #region Coroutines
 
     public IEnumerator dash()
     {
@@ -243,23 +217,22 @@ public class playerControl : MonoBehaviour, IMoveSpeedModifiable
         Vector2 dashVelocity;
         if (userInput.instance.moveInput != Vector2.zero)
         {
-            dashVelocity = new Vector2(userInput.instance.moveInput.x * playerStats.dashSpeed,
-                userInput.instance.moveInput.y * playerStats.dashSpeed);
+            dashVelocity = new Vector2(userInput.instance.moveInput.x * dashSpeed,
+                userInput.instance.moveInput.y * dashSpeed);
         }
         else
         {
-            dashVelocity = new Vector2((isFacingRight ? 1f : -1f) * playerStats.dashSpeed, 0f);
+            dashVelocity = new Vector2((isFacingRight ? 1f : -1f) * dashSpeed, 0f);
         }
 
         rb.linearVelocity = dashVelocity;
         trailRenderer.emitting = true;
 
-        // ปล่อยให้ dash ค่อยๆ หน่วงความเร็วลงระหว่างทาง (แรงต้านน้ำ) แทนการคงที่ตลอดแล้วตัดจบ
         float elapsed = 0f;
-        while (elapsed < playerStats.dashDuration)
+        while (elapsed < dashDuration)
         {
             elapsed += Time.fixedDeltaTime;
-            float decay = 1f - Mathf.Exp(-playerStats.deceleration * Time.fixedDeltaTime * 0.5f);
+            float decay = 1f - Mathf.Exp(-deceleration * Time.fixedDeltaTime * 0.5f);
             rb.linearVelocity = Vector2.Lerp(rb.linearVelocity, dashVelocity * 0.2f, decay);
             yield return new WaitForFixedUpdate();
         }
@@ -269,9 +242,8 @@ public class playerControl : MonoBehaviour, IMoveSpeedModifiable
         isDashing = false;
         rb.gravityScale = originGravity;
 
-        yield return new WaitForSeconds(playerStats.dashCooldown);
+        yield return new WaitForSeconds(dashCooldown);
         canDash = true;
     }
 
-    #endregion
 }

@@ -1,0 +1,1926 @@
+fileFormatVersion: 2
+guid: e50e00ec76d54b1478f89c507d5e5129
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 1
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 12
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: GlobalUI_Set01_0
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 825
+        width: 153
+        height: 164
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f69bb563381160429adb31f4074db8a
+      internalID: 1033616464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_1
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 847
+        width: 146
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbcb956ef75767847a4e217bb03df81f
+      internalID: -822862480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_2
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 848
+        width: 72
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f0efe4de594be844b6271ea7ae5ffdf
+      internalID: -46399796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_3
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 842
+        width: 89
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fe3bd26b30afbe4e9df91e9c747e2c0
+      internalID: 2014747498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_4
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 841
+        width: 90
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e85a3fbaa9d56246ac82895282d8980
+      internalID: 1834343229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_5
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 841
+        width: 88
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a2762c27bdc17f4ab17cc8045713d3a
+      internalID: -1191860831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_6
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 841
+        width: 88
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11c4de538d9f52448971242e4242246c
+      internalID: -88491359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_7
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 841
+        width: 90
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8612ba4e57e80914f951d36517c42906
+      internalID: -1313483713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_8
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 841
+        width: 93
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b57b1aca5833dc4f9888643dd428b9f
+      internalID: 1856263748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_9
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 876
+        width: 123
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d1480db3332e144faede6d5ac662116
+      internalID: 1132451221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_10
+      rect:
+        serializedVersion: 2
+        x: 1377
+        y: 876
+        width: 118
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3039aaf7343433a4fae19bc0f01883b6
+      internalID: -2095261840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_11
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 816
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5db710d358a051b44a25ba94352653ce
+      internalID: 104255411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_12
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 816
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ea9bec4ce073c2469ed580e2e6b2c66
+      internalID: 1527480763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_13
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 816
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 241cf67519bd39d40ba467011d38f2ff
+      internalID: 1641049890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_14
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 806
+        width: 55
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe083014213b9f1498a4149296a66842
+      internalID: 1233379597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_15
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 806
+        width: 55
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28638069e8831414f900479c732b5412
+      internalID: 1479845992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_16
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 806
+        width: 56
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 248944216eabdfd45a72ad0e67781a89
+      internalID: -1743271709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_17
+      rect:
+        serializedVersion: 2
+        x: 1399
+        y: 806
+        width: 56
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 289685070ed2b464f9a03abdb4b7db08
+      internalID: 2104404226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_18
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 806
+        width: 56
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75176ebb9ebf61140afe8991dbfb3c5d
+      internalID: 1864989647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_19
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 721
+        width: 376
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad0c71a3bed6f90409b056e1f3d7cea2
+      internalID: 942015374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_20
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 727
+        width: 83
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45ba4633f7025324f8b45a3a902fbcdc
+      internalID: 591673657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_21
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 727
+        width: 82
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12429a3f9e0f67f4fa1e431c87765d00
+      internalID: 402017127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_22
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 727
+        width: 81
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b07a67263555c264283126270735425b
+      internalID: -236481498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_23
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 726
+        width: 82
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfd1913769347554eaf53e662c4ebcd0
+      internalID: 505177227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_24
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 726
+        width: 83
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96bc9a260b45b13489c85942fe5f623f
+      internalID: -57778038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_25
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 726
+        width: 85
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be0fc626c927aad48a6bac14c3263c99
+      internalID: -1531576625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_26
+      rect:
+        serializedVersion: 2
+        x: 1377
+        y: 736
+        width: 53
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20569e55c094fb14ba88152d2366c99a
+      internalID: 373766531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_27
+      rect:
+        serializedVersion: 2
+        x: 1442
+        y: 736
+        width: 51
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f360ac8feb7afdb44af41646a6f095f8
+      internalID: 576061123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_28
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 632
+        width: 241
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: add2f5271d85dac4085690e6415ba12b
+      internalID: -472734929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_29
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 263
+        width: 304
+        height: 435
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d62c2920437e5484784987a9d30fa2f1
+      internalID: 2010590395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_30
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 308
+        width: 381
+        height: 386
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 24, y: 24, z: 24, w: 24}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3473a5be7113a8047b5dc8563d6b9dfc
+      internalID: 1067938184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_31
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 362
+        width: 462
+        height: 323
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be64fed1355f4cf4f84df20f52402f92
+      internalID: 1206561538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_32
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 532
+        width: 242
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e9d729df5c689040adb9dec8061a268
+      internalID: -494358741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_33
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 441
+        width: 242
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7927ac0b206d5a845bf332b49a8e23d5
+      internalID: 1919457033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_34
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 351
+        width: 242
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ce29c70abd2ced42b3d1babe46db0c8
+      internalID: -1523176266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_35
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 262
+        width: 242
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31aee50b86c17d74faa459702e951d27
+      internalID: -1331059346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_36
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 257
+        width: 149
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 45, y: 14, z: 45, w: 14}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 660f02a49b71b7d449fcacf2e7818209
+      internalID: -642297779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_37
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 257
+        width: 143
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 641fba5811a4c004db1c06b408465b65
+      internalID: 1586739158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_38
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 269
+        width: 60
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a3bab9b448daf3428188da986da5396
+      internalID: 475938606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_39
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 269
+        width: 61
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15e260bbb1994894f9a646520572920d
+      internalID: 578853837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_40
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 269
+        width: 60
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 858f7a16bcea6ee4c876eec850467a66
+      internalID: -575274534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_41
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 269
+        width: 60
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab1a2a90a12d6904d80a08168b4af653
+      internalID: 91066681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_42
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 269
+        width: 60
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 209c94102b3bba54ab608616334bb186
+      internalID: -1531286855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_43
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 269
+        width: 77
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc65234e206324b4aa605e6f03da7c07
+      internalID: -1400154665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_44
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 185
+        width: 123
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04ad77a9c18d2344badeb25bde6105b3
+      internalID: 257813046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_45
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 185
+        width: 120
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed5c15b68832c9f4c9171e9761c66a40
+      internalID: 1467975412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_46
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 186
+        width: 124
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e499bb1aa9954004590ded0ba26aa794
+      internalID: 782990975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_47
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 185
+        width: 127
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 37, y: 18, z: 28, w: 18}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 918a709807a1e8a4596b1b0b7ee0c270
+      internalID: -1339672781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_48
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 154
+        width: 541
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 60, y: 24, z: 60, w: 24}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ef56d1d10e4c3b4686b0cfa3ccf094f
+      internalID: -1975582238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_49
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 205
+        width: 60
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71c36c935bd52b3498c1aaba7c6aba41
+      internalID: 39783812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_50
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 205
+        width: 61
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bc8e198043a47242b9a2ce3459c9110
+      internalID: 603570403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_51
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 205
+        width: 61
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d751c569a20016048a617a79893b3664
+      internalID: -2028643477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_52
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 205
+        width: 60
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab81ff6441b24b1458133ff022b777e7
+      internalID: 795837965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_53
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 205
+        width: 60
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a679fd2386e273942997d05f1a0fa9d6
+      internalID: -1088444047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_54
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 205
+        width: 61
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e0f454a8f6dbe1488406fba0deca8bf
+      internalID: 53942899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_55
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 168
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57b79ee605e22c6448ea610dbf7fd8e0
+      internalID: 1226048238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_56
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 142
+        width: 60
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f298feedc3d69a247b02a501cbef5cbe
+      internalID: -609571160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_57
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 142
+        width: 61
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8248aa5e53055d245a8bc5b4aabd479c
+      internalID: 1525360294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_58
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 142
+        width: 61
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44e0f0608fca0514c98092257cad4692
+      internalID: -1693449145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_59
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 142
+        width: 60
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba6ccddab615dac4a8a07e9dfefa22b9
+      internalID: 1253133577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_60
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 142
+        width: 60
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76cfba2417c7d6a4d85e70c639d058f7
+      internalID: -814496880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_61
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 142
+        width: 61
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e987cf2235b82bf40a88a249f2d18d13
+      internalID: -1931990766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_62
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 113
+        width: 71
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e64ca1f8cc969df4aa92de448413fc5e
+      internalID: -172967792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_63
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 113
+        width: 48
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 489187494c548c44c9745e506ac21d07
+      internalID: -1392496998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_64
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 116
+        width: 44
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4053fcf0789fab84b8a19696b410dd24
+      internalID: 104728871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_65
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 113
+        width: 49
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb7bd8836a65ff543bcf12a7f2603a55
+      internalID: -771754312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_66
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 113
+        width: 51
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d83fe252daa7af848a3e4c0f13162dd3
+      internalID: -1033515299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_67
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 70
+        width: 85
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c29e7fe519ead2e40b20a3adc398646e
+      internalID: 2025118233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_68
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 108
+        width: 511
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97fc8948c024ac640b796475109934fd
+      internalID: -1155032608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_69
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 77
+        width: 60
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1fa261ee1da3374ba2aa4ac567db8aa
+      internalID: -2052106497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_70
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 77
+        width: 61
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 374f8053f038b7e48ad2a51efb0d7589
+      internalID: -1815169489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_71
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 77
+        width: 61
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1472902c24b6c144fb03583038f49f7f
+      internalID: -543558961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_72
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 77
+        width: 60
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a15d49cc7e2654e43923d19019cbafd2
+      internalID: 478087467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_73
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 77
+        width: 60
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f3e97e08d696464183b1dd098923d2f
+      internalID: -1140428356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_74
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 77
+        width: 61
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f0043ff57bf0204a98be0b8b429e567
+      internalID: -1407444089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_75
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 35
+        width: 132
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c7128965326321488e31520c49baa88
+      internalID: 648905443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_76
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 54
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 890ea42a6cc38be47863c8772c209b59
+      internalID: 257127983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set01_77
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 52
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54e084f85e91ccf4885d9ce06bd3acba
+      internalID: -1978197286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: cb35290d768d5e64293d698387d961e3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      GlobalUI_Set01_0: 1033616464
+      GlobalUI_Set01_1: -822862480
+      GlobalUI_Set01_10: -2095261840
+      GlobalUI_Set01_11: 104255411
+      GlobalUI_Set01_12: 1527480763
+      GlobalUI_Set01_13: 1641049890
+      GlobalUI_Set01_14: 1233379597
+      GlobalUI_Set01_15: 1479845992
+      GlobalUI_Set01_16: -1743271709
+      GlobalUI_Set01_17: 2104404226
+      GlobalUI_Set01_18: 1864989647
+      GlobalUI_Set01_19: 942015374
+      GlobalUI_Set01_2: -46399796
+      GlobalUI_Set01_20: 591673657
+      GlobalUI_Set01_21: 402017127
+      GlobalUI_Set01_22: -236481498
+      GlobalUI_Set01_23: 505177227
+      GlobalUI_Set01_24: -57778038
+      GlobalUI_Set01_25: -1531576625
+      GlobalUI_Set01_26: 373766531
+      GlobalUI_Set01_27: 576061123
+      GlobalUI_Set01_28: -472734929
+      GlobalUI_Set01_29: 2010590395
+      GlobalUI_Set01_3: 2014747498
+      GlobalUI_Set01_30: 1067938184
+      GlobalUI_Set01_31: 1206561538
+      GlobalUI_Set01_32: -494358741
+      GlobalUI_Set01_33: 1919457033
+      GlobalUI_Set01_34: -1523176266
+      GlobalUI_Set01_35: -1331059346
+      GlobalUI_Set01_36: -642297779
+      GlobalUI_Set01_37: 1586739158
+      GlobalUI_Set01_38: 475938606
+      GlobalUI_Set01_39: 578853837
+      GlobalUI_Set01_4: 1834343229
+      GlobalUI_Set01_40: -575274534
+      GlobalUI_Set01_41: 91066681
+      GlobalUI_Set01_42: -1531286855
+      GlobalUI_Set01_43: -1400154665
+      GlobalUI_Set01_44: 257813046
+      GlobalUI_Set01_45: 1467975412
+      GlobalUI_Set01_46: 782990975
+      GlobalUI_Set01_47: -1339672781
+      GlobalUI_Set01_48: -1975582238
+      GlobalUI_Set01_49: 39783812
+      GlobalUI_Set01_5: -1191860831
+      GlobalUI_Set01_50: 603570403
+      GlobalUI_Set01_51: -2028643477
+      GlobalUI_Set01_52: 795837965
+      GlobalUI_Set01_53: -1088444047
+      GlobalUI_Set01_54: 53942899
+      GlobalUI_Set01_55: 1226048238
+      GlobalUI_Set01_56: -609571160
+      GlobalUI_Set01_57: 1525360294
+      GlobalUI_Set01_58: -1693449145
+      GlobalUI_Set01_59: 1253133577
+      GlobalUI_Set01_6: -88491359
+      GlobalUI_Set01_60: -814496880
+      GlobalUI_Set01_61: -1931990766
+      GlobalUI_Set01_62: -172967792
+      GlobalUI_Set01_63: -1392496998
+      GlobalUI_Set01_64: 104728871
+      GlobalUI_Set01_65: -771754312
+      GlobalUI_Set01_66: -1033515299
+      GlobalUI_Set01_67: 2025118233
+      GlobalUI_Set01_68: -1155032608
+      GlobalUI_Set01_69: -2052106497
+      GlobalUI_Set01_7: -1313483713
+      GlobalUI_Set01_70: -1815169489
+      GlobalUI_Set01_71: -543558961
+      GlobalUI_Set01_72: 478087467
+      GlobalUI_Set01_73: -1140428356
+      GlobalUI_Set01_74: -1407444089
+      GlobalUI_Set01_75: 648905443
+      GlobalUI_Set01_76: 257127983
+      GlobalUI_Set01_77: -1978197286
+      GlobalUI_Set01_8: 1856263748
+      GlobalUI_Set01_9: 1132451221
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

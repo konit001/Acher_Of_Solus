@@ -47,59 +47,9 @@
                     "priority": 0
                 },
                 {
-                    "name": "Inventory",
-                    "type": "Button",
-                    "id": "18df7570-8689-4d01-aff8-e5a3d5b329ed",
-                    "expectedControlType": "",
-                    "processors": "",
-                    "interactions": "",
-                    "initialStateCheck": false,
-                    "priority": 0
-                },
-                {
-                    "name": "Equipment",
-                    "type": "Button",
-                    "id": "d8530990-eb43-4c4d-81af-7084eb46b7f5",
-                    "expectedControlType": "",
-                    "processors": "",
-                    "interactions": "",
-                    "initialStateCheck": false,
-                    "priority": 0
-                },
-                {
-                    "name": "Skill",
-                    "type": "Button",
-                    "id": "67794eac-889c-46b2-bf0b-2e4a00803c79",
-                    "expectedControlType": "",
-                    "processors": "",
-                    "interactions": "",
-                    "initialStateCheck": false,
-                    "priority": 0
-                },
-                {
                     "name": "Map",
                     "type": "Button",
                     "id": "c65d5b97-36ef-44db-96b0-60b32e7786a7",
-                    "expectedControlType": "",
-                    "processors": "",
-                    "interactions": "",
-                    "initialStateCheck": false,
-                    "priority": 0
-                },
-                {
-                    "name": "Tasks",
-                    "type": "Button",
-                    "id": "450eed71-0f4f-4f85-826b-0007e9687798",
-                    "expectedControlType": "",
-                    "processors": "",
-                    "interactions": "",
-                    "initialStateCheck": false,
-                    "priority": 0
-                },
-                {
-                    "name": "Codex",
-                    "type": "Button",
-                    "id": "331da78b-39cb-41d3-a234-afa58017d2af",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
@@ -144,36 +94,6 @@
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": true,
-                    "priority": 0
-                },
-                {
-                    "name": "Click",
-                    "type": "PassThrough",
-                    "id": "282d712f-35cf-4c27-aa1f-b2227d4ac2ba",
-                    "expectedControlType": "Button",
-                    "processors": "",
-                    "interactions": "",
-                    "initialStateCheck": true,
-                    "priority": 0
-                },
-                {
-                    "name": "RightClick",
-                    "type": "PassThrough",
-                    "id": "a1a68207-366f-4b37-b682-943236273612",
-                    "expectedControlType": "Button",
-                    "processors": "",
-                    "interactions": "",
-                    "initialStateCheck": false,
-                    "priority": 0
-                },
-                {
-                    "name": "MiddleClick",
-                    "type": "PassThrough",
-                    "id": "9b2093d6-0d98-4408-aae3-3cd387b86bf4",
-                    "expectedControlType": "Button",
-                    "processors": "",
-                    "interactions": "",
-                    "initialStateCheck": false,
                     "priority": 0
                 },
                 {
@@ -507,28 +427,6 @@
                 },
                 {
                     "name": "",
-                    "id": "1c2c93f0-0b8c-4ed9-9c41-21bd15a4a2ae",
-                    "path": "<Keyboard>/t",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": ";Keyboard&Mouse",
-                    "action": "Tasks",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "9170c1c7-7e89-4fe9-82d7-b0f6c8e9a4f8",
-                    "path": "<Keyboard>/c",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "Equipment",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
                     "id": "cf70f2ac-5cc6-4cc6-b222-d0e69fd6a43d",
                     "path": "<Keyboard>/escape",
                     "interactions": "",
@@ -595,78 +493,12 @@
                 },
                 {
                     "name": "",
-                    "id": "86a2ed62-8cd2-47fb-8aba-f97205fa78fe",
-                    "path": "<Mouse>/leftButton",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": ";Keyboard&Mouse",
-                    "action": "Click",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "f67ab5ac-c8ec-4783-ba5c-7891f05e34df",
-                    "path": "<Pen>/tip",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": ";Keyboard&Mouse",
-                    "action": "Click",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "82ebc5f7-697e-48a7-8b4e-e7220354f5cc",
-                    "path": "<Touchscreen>/touch*/press",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "Touch",
-                    "action": "Click",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "f01e5230-f517-4976-9d88-d0601178dd5f",
-                    "path": "<XRController>/trigger",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "XR",
-                    "action": "Click",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
                     "id": "429d03be-5b1c-4d84-a2a7-703c94cc6a63",
                     "path": "<Mouse>/scroll",
                     "interactions": "",
                     "processors": "",
                     "groups": ";Keyboard&Mouse",
                     "action": "ScrollWheel",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "12e8713e-4261-4adf-9737-e456cf3b3151",
-                    "path": "<Mouse>/rightButton",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "Keyboard&Mouse",
-                    "action": "RightClick",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "393fbcc2-d701-4056-bbb7-3c82ab4b6b7f",
-                    "path": "<Mouse>/middleButton",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "Keyboard&Mouse",
-                    "action": "MiddleClick",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
@@ -689,39 +521,6 @@
                     "processors": "",
                     "groups": "XR",
                     "action": "TrackedDeviceOrientation",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "f2ff2838-bd08-4ea0-b86f-f9b887e85995",
-                    "path": "<Keyboard>/b",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": ";Keyboard&Mouse",
-                    "action": "Inventory",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "3f68dde5-3361-40e0-822b-2356e62d7a8c",
-                    "path": "<Keyboard>/v",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "Skill",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "0962a019-9c42-433b-8b0e-195d7b59cf2f",
-                    "path": "<Keyboard>/g",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "Codex",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },

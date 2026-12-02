@@ -4,16 +4,19 @@ using UnityEngine;
 public class artifactData : BaseItemData
 {
     [Header("Basic Info")]
-    public ArtifactType artifactType;
-    public Rarity rarity;
+    public ArtifactType _ArtifactType;
+    [TextArea(1 , 5)] public string _ArtifactDescription;
 
-    [Header("Effect Stats")]
-    [TextArea(3, 5)] public string EffectDescription;
+    [Header("Status")]
+    public float _maxHealth;
+    public float _baseAttack;
+    public float _ElementalBonus;
+    public int _CritRate; 
+    public int _CritDamage;
+    public float _Defend;
+    public int _Luck;
+    public int level;
 
-    public Vector2 maxHealth;
-    public Vector2 baseAttack;
-    public Vector2 ElementalBonus;
-    public Vector2 CritRate; 
-    public Vector2 CritDamage;
-    public Vector2 Defend;
+    [Space(20)]
+    public ItemLevelData levelData;
 }

@@ -3,7 +3,10 @@ using UnityEngine;
 public class SpearAttack : State
 {
     public AnimationClip anim;
-    public PlayerAttack input;
+    public SpearWeaponAttack spear;     // ตัวจัดการโจมตีของหอก — บอกว่ากำลังโจมตีอยู่ไหม
+
+    public override bool CanEnter() => spear.IsBusy;
+
     public override void Enter()
     {
         animator.Play(anim.name);

@@ -75,44 +75,48 @@ public class enemyCombat : MonoBehaviour, IActionGate
                         PlayerHealth playerHealth = hitCollider.GetComponentInParent<PlayerHealth>();
                         if (playerHealth != null)
                         {
-                            DamageCalculation(playerHealth);
+                            DealDamage(playerHealth);
                         }
                     });
                 }
             }
         }
     }
-    public void DamageCalculation(PlayerHealth targetEnemy)
+
+    public void DealDamage(PlayerHealth target)
     {
+        DamageResult result = DamageCalculator.Calculate(BuildAttackStats(), BuildDefenseStats(target), 1f);
 
-        //enemy
-        float damage = enemy.baseAttack * (1 + enemy.ElementalBonus / 100f);
-        bool isCrit = Random.Range(0f, 100f) <= enemy.CritRate;
-        if (isCrit)
+        target.TakeDamage(Mathf.Max(result.finalDamage, 1f));   // ศัตรูตีผู้เล่นขั้นต่ำ 1 เหมือนเดิม
+
+        if (target.IsAlive)
         {
-            float cirtMult = (1 + enemy.CritDamage / 100f) * 1.25f;
-            damage *= cirtMult;
+            StatusEffectManager.Instance?.TryApplyOnHit(target.gameObject, result.element, result.luck);
         }
+    }
 
-        //player
-        float enemyDefend = targetEnemy.playerStats.Defend * (targetEnemy.playerStats.ResistanceDamage / 100f);
-
-        float totalDamage = damage - enemyDefend;
-        totalDamage = Mathf.Max(totalDamage, 1f);
-
-        Debug.Log(totalDamage);
-        targetEnemy.TakeDamage(totalDamage);
-
-        // ติดสถานะได้เฉพาะเป้าหมายที่ยังไม่ตายจากหมัดนี้ — ฝั่งศัตรูใช้โชคของตัวเองตัวเดียว ไม่มีอาวุธมาบวก
-        if (targetEnemy.IsAlive)
+    // สเตตัสโจมตีมาจาก enemyStatus ตรง ๆ ธาตุก็ของศัตรูตัวนี้
+    private AttackStats BuildAttackStats()
+    {
+        return new AttackStats
         {
-            Debug.Log($"[OnHit] enemyCombat → manager {(StatusEffectManager.Instance != null ? "พร้อม" : "= null!")} | ธาตุ = {enemy.elementType} | enemyLuck = {enemy.Luck}");
-            StatusEffectManager.Instance?.TryApplyOnHit(targetEnemy.gameObject, enemy.elementType, enemy.Luck);
-        }
-        else
+            attack = enemy.baseAttack,
+            elementalBonus = enemy.ElementalBonus,
+            critRate = enemy.CritRate,
+            critDamage = enemy.CritDamage,
+            luck = enemy.Luck,
+            element = enemy.elementType
+        };
+    }
+
+    // ผู้เล่นยังไม่มีค่าต้านธาตุ/ต้านคริในสูตรฝั่งนี้ (เหมือนเดิม) จึงปล่อยเป็น 0
+    private DefenseStats BuildDefenseStats(PlayerHealth target)
+    {
+        return new DefenseStats
         {
-            Debug.Log("[OnHit] enemyCombat → ผู้เล่นตายจากนัดนี้แล้ว ข้ามการติดสถานะ");
-        }
+            defend = target.playerStats.Defend,
+            resistanceDamage = target.playerStats.ResistanceDamage,
+        };
     }
 
     void OnDrawGizmosSelected()

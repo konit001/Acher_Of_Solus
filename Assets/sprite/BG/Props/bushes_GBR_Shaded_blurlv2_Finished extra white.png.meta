@@ -1,0 +1,533 @@
+fileFormatVersion: 2
+guid: de947507da6bb664bab196554c39b835
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bushes_GBR_Shaded_blurlv2_Finished extra white_0
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 1852
+        width: 473
+        height: 509
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6c670b5e36038b43ae9f648dc440f78
+      internalID: 1403918187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bushes_GBR_Shaded_blurlv2_Finished extra white_1
+      rect:
+        serializedVersion: 2
+        x: 1355
+        y: 1857
+        width: 472
+        height: 509
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34efbc8c8dcbb204180750b4d7dd71f3
+      internalID: 1807498999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bushes_GBR_Shaded_blurlv2_Finished extra white_2
+      rect:
+        serializedVersion: 2
+        x: 2228
+        y: 1855
+        width: 472
+        height: 509
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97b035c7e4a270146b32db4b686e0083
+      internalID: -1964174077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bushes_GBR_Shaded_blurlv2_Finished extra white_3
+      rect:
+        serializedVersion: 2
+        x: 3087
+        y: 1854
+        width: 473
+        height: 509
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7753bfa0feb260d4d998fe22b632a62b
+      internalID: 1379435294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bushes_GBR_Shaded_blurlv2_Finished extra white_4
+      rect:
+        serializedVersion: 2
+        x: 3943
+        y: 1852
+        width: 473
+        height: 508
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96bc6b8294aee734f97974b3000d936d
+      internalID: -1090675369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bushes_GBR_Shaded_blurlv2_Finished extra white_5
+      rect:
+        serializedVersion: 2
+        x: 4841
+        y: 1850
+        width: 472
+        height: 510
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07ded85cd54dedf42a3daabf26b64057
+      internalID: 1701732301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bushes_GBR_Shaded_blurlv2_Finished extra white_6
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 987
+        width: 473
+        height: 508
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7b79be4d62e92c4d8bfdc3493840458
+      internalID: -854582657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bushes_GBR_Shaded_blurlv2_Finished extra white_7
+      rect:
+        serializedVersion: 2
+        x: 1352
+        y: 990
+        width: 473
+        height: 509
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57f990ba847c9a848beb0c2b7b0f7899
+      internalID: 1586743054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bushes_GBR_Shaded_blurlv2_Finished extra white_8
+      rect:
+        serializedVersion: 2
+        x: 2225
+        y: 990
+        width: 473
+        height: 508
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8da9e57524f2b8949b8424b0783534fb
+      internalID: -782648760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bushes_GBR_Shaded_blurlv2_Finished extra white_9
+      rect:
+        serializedVersion: 2
+        x: 3085
+        y: 988
+        width: 472
+        height: 508
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33c0462a3957d0a46afc41212bb7e3fe
+      internalID: -366776488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bushes_GBR_Shaded_blurlv2_Finished extra white_10
+      rect:
+        serializedVersion: 2
+        x: 3941
+        y: 985
+        width: 472
+        height: 510
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fd34e6df36fe494b99affd79eed08cc
+      internalID: -286921207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bushes_GBR_Shaded_blurlv2_Finished extra white_11
+      rect:
+        serializedVersion: 2
+        x: 4838
+        y: 985
+        width: 472
+        height: 507
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e33f5594f49021f42b5ea7d1619cb0e6
+      internalID: 1636540845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bushes_GBR_Shaded_blurlv2_Finished extra white_12
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 215
+        width: 473
+        height: 508
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb5381fc2d2bfab4a97a7183f60a6ed5
+      internalID: 1138791652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bushes_GBR_Shaded_blurlv2_Finished extra white_13
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 220
+        width: 472
+        height: 508
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdfb1d43e55d9e04fa9434021fe68f37
+      internalID: 1274930059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bushes_GBR_Shaded_blurlv2_Finished extra white_14
+      rect:
+        serializedVersion: 2
+        x: 2223
+        y: 218
+        width: 472
+        height: 508
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: baa27d0a1b720774b87a3d90fa240dae
+      internalID: -2017994234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bushes_GBR_Shaded_blurlv2_Finished extra white_15
+      rect:
+        serializedVersion: 2
+        x: 3082
+        y: 215
+        width: 474
+        height: 510
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 660770232a11035489a777c92faea1f0
+      internalID: 572964934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bushes_GBR_Shaded_blurlv2_Finished extra white_16
+      rect:
+        serializedVersion: 2
+        x: 3938
+        y: 214
+        width: 474
+        height: 509
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 713f550d36899614abfbd1493e8b0b4f
+      internalID: 1174543753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bushes_GBR_Shaded_blurlv2_Finished extra white_17
+      rect:
+        serializedVersion: 2
+        x: 4836
+        y: 212
+        width: 472
+        height: 508
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecc5e47808312f14280cee327030acf8
+      internalID: -1499933493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 07aa6c9047b5f9d42b6ccaa52dbf442c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      bushes_GBR_Shaded_blurlv2_Finished extra white_0: 1403918187
+      bushes_GBR_Shaded_blurlv2_Finished extra white_1: 1807498999
+      bushes_GBR_Shaded_blurlv2_Finished extra white_10: -286921207
+      bushes_GBR_Shaded_blurlv2_Finished extra white_11: 1636540845
+      bushes_GBR_Shaded_blurlv2_Finished extra white_12: 1138791652
+      bushes_GBR_Shaded_blurlv2_Finished extra white_13: 1274930059
+      bushes_GBR_Shaded_blurlv2_Finished extra white_14: -2017994234
+      bushes_GBR_Shaded_blurlv2_Finished extra white_15: 572964934
+      bushes_GBR_Shaded_blurlv2_Finished extra white_16: 1174543753
+      bushes_GBR_Shaded_blurlv2_Finished extra white_17: -1499933493
+      bushes_GBR_Shaded_blurlv2_Finished extra white_2: -1964174077
+      bushes_GBR_Shaded_blurlv2_Finished extra white_3: 1379435294
+      bushes_GBR_Shaded_blurlv2_Finished extra white_4: -1090675369
+      bushes_GBR_Shaded_blurlv2_Finished extra white_5: 1701732301
+      bushes_GBR_Shaded_blurlv2_Finished extra white_6: -854582657
+      bushes_GBR_Shaded_blurlv2_Finished extra white_7: 1586743054
+      bushes_GBR_Shaded_blurlv2_Finished extra white_8: -782648760
+      bushes_GBR_Shaded_blurlv2_Finished extra white_9: -366776488
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -7,13 +7,15 @@ namespace Player.Input
     {
         public static userInput instance;
         public InputActionAsset inputSystem;
-        public Vector2 moveInput; 
+        public Vector2 moveInput;
         public Vector2 lookInput;
         public bool attackLeftInput;
         public bool attackRightInput;
         public bool interactInput;
         public bool jumpInput;
-        public bool sprintInput;
+        public bool dashInput;
+        public bool skillLeftInput;
+        public bool skillRightInput;
 
         private InputAction _moveAction;
         private InputAction _lookAction;
@@ -21,7 +23,9 @@ namespace Player.Input
         private InputAction _attackRightAction;
         private InputAction _interactAction;
         private InputAction _jumpAction;
-        private InputAction _sprintAction;
+        private InputAction _dashAction;
+        private InputAction _skillLeftAction;
+        private InputAction _skillRightAction;
 
 
         public void Awake()
@@ -40,7 +44,9 @@ namespace Player.Input
             _attackRightAction = player.FindAction("AttackRight");
             _interactAction = player.FindAction("Interact");
             _jumpAction = player.FindAction("Jump");
-            _sprintAction = player.FindAction("Sprint");
+            _dashAction = player.FindAction("Dash");
+            _skillLeftAction = player.FindAction("SkillLeft");
+            _skillRightAction = player.FindAction("SkillRight");
         }
         public void updateInputSystem()
         {
@@ -50,7 +56,9 @@ namespace Player.Input
             attackRightInput = _attackRightAction.WasPressedThisFrame();
             interactInput = _interactAction.WasReleasedThisFrame();
             jumpInput = _jumpAction.WasReleasedThisFrame();
-            sprintInput = _sprintAction.WasPressedThisFrame();
+            dashInput = _dashAction.WasPressedThisFrame();
+            skillLeftInput = _skillLeftAction.WasPressedThisFrame();
+            skillRightInput = _skillRightAction.WasPressedThisFrame();
         }
         private void OnEnable() => inputSystem.Enable();
         private void OnDisable() => inputSystem.Disable();

@@ -20,15 +20,10 @@ public class PlayerHealth : CharacterHealth
         base.TakeDamage(damage);
     }
 
-    // เมื่อผู้เล่นเลือดหมด ฟังก์ชัน Die จาก CharacterHealth จะทำงาน
     protected override void Die()
     {
         base.Die();
         
-        // เรียกให้หน้าต่าง Game Over เด้งขึ้นมา
-        if (GameOverController.instance != null)
-        {
-            GameOverController.instance.ShowGameOver();
-        }
+        GameOverController.ShowGameOver();
     }
 }

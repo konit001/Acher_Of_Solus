@@ -6,7 +6,7 @@ public class enemyStatus : ScriptableObject
     [Header("Basic Info")]
     public string characterName;
     [TextArea(2, 4)]public string description;
-    public enemyType enemyType;
+    public EntityType enemyType;
     public ElementType elementType;
     public int ExpReward;
     public bool isBoss;

@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f16f82502a42e5448c2b0e38528b305, type: 3}
+  m_Name: Main_StrikerCore
+  m_EditorClassIdentifier: Assembly-CSharp::PassiveNodeData
+  nodeId: 201
+  nodeName: Striker Core
+  description: Core of the striker path. Strike first, strike hard. Attack +230.
+  icon: {fileID: 0}
+  nodeType: 0
+  status: 3
+  value: 230
+  cost: 0
+  requirements: []
+  subNodes:
+  - {fileID: 11400000, guid: 257c0f7ba800407e97db0c99491f3aa8, type: 2}
+  - {fileID: 11400000, guid: 0654f541897f4bba8ed670dc39bd97f4, type: 2}
+  - {fileID: 11400000, guid: 1767efba0daf46b189741a3ff83f6f94, type: 2}
+  normalNodes:
+  - {fileID: 11400000, guid: e90329100c0346c8b9e52e183058a289, type: 2}
+  - {fileID: 11400000, guid: c1964de14426498a92ca7aa33c7b00e5, type: 2}
+  - {fileID: 11400000, guid: b1bf6fe553134c789d7332df4003b3d8, type: 2}
+  - {fileID: 11400000, guid: 37b841a891864932b0525f666da582ba, type: 2}
+  - {fileID: 11400000, guid: 05de005aeed8409da939e7e6cfa43454, type: 2}
+  - {fileID: 11400000, guid: 220892f45a30474db6a7b50b10f17094, type: 2}
+  - {fileID: 11400000, guid: c665d0975b8d492cafc80f1abdc1c0de, type: 2}
+  - {fileID: 11400000, guid: aa5a6a7ad0cf452abe84ace0f9d79610, type: 2}

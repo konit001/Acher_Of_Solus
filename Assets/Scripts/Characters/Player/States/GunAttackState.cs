@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class GunAttackState : State
 {
-    public PlayerAttack input;
+    public GunWeaponAttack gun;         // ตัวจัดการโจมตีของปืน — บอกว่ากำลังยิง/คูลดาวน์อยู่ไหม
 
     [Header("Renderers")]
     public SpriteRenderer fullBody;
@@ -10,19 +10,18 @@ public class GunAttackState : State
     public SpriteRenderer gunBody;
 
     [Header("Clips")]
-    public AnimationClip bodyShootAnim;   // Layer 1
-    public AnimationClip legsIdleAnim;    // Layer 0
-    public AnimationClip legsMoveAnim;    // Layer 0
+    public AnimationClip bodyShootAnim;
+    public AnimationClip legsIdleAnim;
+    public AnimationClip legsMoveAnim;
     public int bodyLayerIndex = 1;
-
-    [Header("Linger")]
-    public float legsLingerTime = 0.3f;   // ขาค้างอยู่หลังท่อนบนจบ
+    private int lastShotCount;
+    private AnimationClip legsClip;
 
     private bool legsMoving;
     private float bodyStartTime;
     private bool bodyPlaying;
 
-    public override bool CanEnter() => input.isShooting;
+    public override bool CanEnter() => gun.IsBusy || (state == this && !IsComplete);
 
     public override void Enter()
     {
@@ -30,6 +29,8 @@ public class GunAttackState : State
         gunLegs.enabled = true;
         gunBody.enabled = true;
 
+        lastShotCount = gun.ShotCount;
+        legsClip = null;
         legsMoving = IsMoving();
         PlayLegs();
         StartBody();
@@ -46,22 +47,20 @@ public class GunAttackState : State
         }
 
         // กดยิงอีกรอบ: รีสตาร์ทเฉพาะท่อนบน ขาไม่ถูกแตะ
-        if (input.isShooting && (!bodyPlaying || Time.time - bodyStartTime >= bodyShootAnim.length))
+        if (gun.ShotCount != lastShotCount)
         {
+            lastShotCount = gun.ShotCount;
             StartBody();
         }
 
-        // ท่อนบนจบแล้ว: ซ่อน body และเริ่มนับ linger
+        // รอให้ body จบก่อนออกจาก state โดยยังคงแสดง body/leg ทั้งคู่ไว้
+        // Exit() จะสลับกลับไปใช้ full body ในเฟรมถัดไป จึงไม่มีช่วงที่เหลือแต่ขา
         if (bodyPlaying && Time.time - bodyStartTime >= bodyShootAnim.length)
         {
             bodyPlaying = false;
             animator.SetLayerWeight(bodyLayerIndex, 0f);
-            gunBody.enabled = false;
-        }
-
-        // จบ state เมื่อท่อนบนจบ + พ้นช่วง linger
-        if (!bodyPlaying && Time.time - (bodyStartTime + bodyShootAnim.length) >= legsLingerTime)
             IsComplete = true;
+        }
     }
 
     public override void Exit()
@@ -74,6 +73,7 @@ public class GunAttackState : State
 
     private void StartBody()
     {
+        IsComplete = false;
         bodyStartTime = Time.time;
         bodyPlaying = true;
         gunBody.enabled = true;
@@ -81,11 +81,15 @@ public class GunAttackState : State
         animator.Play(bodyShootAnim.name, bodyLayerIndex, 0f);
     }
 
-    private bool IsMoving() => Mathf.Abs(rb.linearVelocity.x) > 0.1f;
+    // เกณฑ์เดียวกับ PlayerMoveState/PlayerIdleState — นับทั้งแกน X และ Y ไม่ใช่แค่แกน X
+    private bool IsMoving() => rb.linearVelocity.sqrMagnitude > 0.1f;
 
     private void PlayLegs()
     {
         var clip = legsMoving ? legsMoveAnim : legsIdleAnim;
+         if (clip == legsClip) return;
+        
+        legsClip = clip;
         animator.Play(clip.name, 0, 0f);
     }
 }

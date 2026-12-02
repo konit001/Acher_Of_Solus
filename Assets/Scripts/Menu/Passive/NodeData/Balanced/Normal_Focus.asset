@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f16f82502a42e5448c2b0e38528b305, type: 3}
+  m_Name: Normal_Focus
+  m_EditorClassIdentifier: Assembly-CSharp::PassiveNodeData
+  nodeId: 112
+  nodeName: Focus
+  description: A clear, calm mind. Crit Rate +2.
+  icon: {fileID: 0}
+  nodeType: 2
+  status: 6
+  value: 2
+  cost: 1
+  requirements:
+  - {fileID: 11400000, guid: b029fedb5ac648789d0f0620a13ce28e, type: 2}
+  - {fileID: 11400000, guid: 1f3d3f1c84fc403d9555c0165454916f, type: 2}
+  subNodes: []
+  normalNodes: []

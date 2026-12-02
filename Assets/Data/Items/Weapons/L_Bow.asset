@@ -14,19 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WeaponLevelData
   maxLevel: 10
   steps:
-  - materials:
-    - material: {fileID: 11400000, guid: f5b162d20ad98d5449ecc2b52d82258b, type: 2}
-      amount: 2
-    - material: {fileID: 11400000, guid: 396794bcfeb2ab44b923a3d6fd6a8acf, type: 2}
-      amount: 2
+  - materials: []
     coinCost: 0
     statBonusPercent: 2
-  - materials:
-    - material: {fileID: 11400000, guid: f5b162d20ad98d5449ecc2b52d82258b, type: 2}
-      amount: 3
-    - material: {fileID: 11400000, guid: 396794bcfeb2ab44b923a3d6fd6a8acf, type: 2}
-      amount: 4
-    - material: {fileID: 11400000, guid: 18b20fd5512f58e4189037843575b481, type: 2}
-      amount: 1
+  - materials: []
     coinCost: 0
     statBonusPercent: 3

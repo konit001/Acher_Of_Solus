@@ -12,16 +12,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3b2c88728263ce74686cbc5d14f83443, type: 3}
   m_Name: Brooch
   m_EditorClassIdentifier: Assembly-CSharp::artifactData
-  itemName: 
-  description: 
-  itemType: 3
+  itemName: Brooch (for test)
+  description: for test
+  itemType: 2
   itemImage: {fileID: 21300000, guid: 368656fe698fd3c44875c35268c15a96, type: 3}
-  artifactType: 0
-  rarity: 0
-  EffectDescription: 
-  maxHealth: {x: 1, y: 5}
-  baseAttack: {x: 1, y: 5}
-  ElementalBonus: {x: 1, y: 5}
-  CritRate: {x: 1, y: 5}
-  CritDamage: {x: 1, y: 5}
-  Defend: {x: 1, y: 5}
+  autoCollect: 0
+  _ArtifactType: 0
+  _ArtifactDescription: "for test: +20 Max Health"
+  _maxHealth: 20
+  _baseAttack: 0
+  _ElementalBonus: 0
+  _CritRate: 0
+  _CritDamage: 0
+  _Defend: 0
+  _Luck: 0

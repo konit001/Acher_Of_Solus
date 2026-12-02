@@ -11,7 +11,6 @@ public abstract class State : MonoBehaviour
 
     protected Core core;
     public stateMacines macine;
-    // public State parent;
     public State state => macine.state;
 
     [Header("Selection")]

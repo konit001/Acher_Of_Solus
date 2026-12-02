@@ -12,33 +12,32 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e3b74185688dbc04a9bb7cbd40b3b72b, type: 3}
   m_Name: _SlashWave
   m_EditorClassIdentifier: Assembly-CSharp::ActiveSkillData
-  skillId: 1001
   skillName: SlashWave
   description: 
-  tier: 1
-  icon: {fileID: 0}
-  requiredPreviousSkill: {fileID: 11400000, guid: 463debe3fb3f845418b9e50b78e7e86a, type: 2}
-  skillPointCost: 1
+  icon: {fileID: 21300000, guid: b71f32ffa5dc8fa489326ee839c08285, type: 3}
   skillType: 0
   elementType: 2
-  cooldown: 1.5
-  damageMultiplier: 0.6
   baseDamage: 25
-  meleeStats:
-    hitBoxSize: {x: 2, y: 1.5}
-    meleeRange: 1.5
-    knockbackForce: 8
-  rangedStats:
-    projectilePrefab: {fileID: 0}
-    projectileSpeed: 0
-    projectileLifeTime: 0
-    projectileCount: 0
+  wave:
+    projectilePrefab: {fileID: 2296684803298533560, guid: 64fe1c67504cb474aa4411bf20189c42, type: 3}
+    speed: 15
+    lifeTime: 1
+    count: 5
     targetLayers:
       serializedVersion: 2
-      m_Bits: 0
-  effectRadius: 0
-  buffEffect: {fileID: 0}
-  castAnim: {fileID: 0}
+      m_Bits: 128
+  area:
+    radius: 0
+    duration: 0
+    tickInterval: 0
+  stages:
+  - requiredLevel: 1
+    damageMultiplier: 0
+    cooldown: 10
+  - requiredLevel: 2
+    damageMultiplier: 10000
+    cooldown: 0.2
+  castAnim: {fileID: 7400000, guid: 7e213453021e1824c879bd39764725c7, type: 2}
   castEffectPrefab: {fileID: 0}
   hitEffectPrefab: {fileID: 0}
   castSfx: {fileID: 0}

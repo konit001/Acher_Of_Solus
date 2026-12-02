@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f16f82502a42e5448c2b0e38528b305, type: 3}
+  m_Name: Normal_SavageEdge
+  m_EditorClassIdentifier: Assembly-CSharp::PassiveNodeData
+  nodeId: 211
+  nodeName: Savage Edge
+  description: 'Cuts without restraint. Crit Damage +5.'
+  icon: {fileID: 0}
+  nodeType: 2
+  status: 7
+  value: 5
+  cost: 1
+  requirements:
+  - {fileID: 11400000, guid: 1678d254d12948a9918ee474b8c9bd56, type: 2}
+  subNodes: []
+  normalNodes: []

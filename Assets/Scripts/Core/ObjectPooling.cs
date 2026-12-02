@@ -3,8 +3,6 @@ using System.Collections.Generic;
 using System.IO;
 using UnityEngine;
 
-public class ObjectPooling : MonoBehaviour
-{
     [System.Serializable]
     public class Pool
     {
@@ -12,6 +10,8 @@ public class ObjectPooling : MonoBehaviour
         public int size;
     }
 
+public class ObjectPooling : MonoBehaviour
+{
     #region Singleton 
     public static ObjectPooling Instance;
     void Awake()
@@ -20,7 +20,6 @@ public class ObjectPooling : MonoBehaviour
         {
             Instance = this;
 
-            // สร้างที่นี่แทน Start() เผื่อมีคนเรียก SpawnFromPool ก่อน Start ของ Object นี้จะรัน
             poolDictionary = new Dictionary<GameObject, Queue<GameObject>>();
         }
         else
@@ -32,8 +31,6 @@ public class ObjectPooling : MonoBehaviour
 
     public List<Pool> pools;
     public Dictionary<GameObject, Queue<GameObject>> poolDictionary;
-
-    [Tooltip("ขนาด pool ที่สร้างให้อัตโนมัติ เมื่อมีคนขอ prefab ที่ไม่ได้ลงทะเบียนไว้ใน List")]
     public int defaultPoolSize = 10;
 
     void Start()
@@ -44,14 +41,16 @@ public class ObjectPooling : MonoBehaviour
         }
     }
 
-    // แยกออกมาเพื่อให้ทั้งตอน Start และตอนสร้าง pool อัตโนมัติใช้โค้ดชุดเดียวกัน
     private Queue<GameObject> CreatePool(GameObject prefab, int size)
     {
         Queue<GameObject> objectPool = new Queue<GameObject>();
 
+        Transform poolParent = new GameObject (prefab.name + " Pool").transform;
+        poolParent.SetParent(transform);
+
         for (int i = 0; i < size; i++)
         {
-            GameObject obj = Instantiate(prefab);
+            GameObject obj = Instantiate(prefab , poolParent);
             obj.SetActive(false);
             objectPool.Enqueue(obj);
         }
@@ -64,7 +63,6 @@ public class ObjectPooling : MonoBehaviour
     {
         if (prefab == null) return null;
 
-        // prefab ของสกิลใหม่ ๆ มักไม่ได้ถูกใส่ใน List ของ Inspector — สร้าง pool ให้เองดีกว่าเงียบหาย
         if (!poolDictionary.TryGetValue(prefab, out Queue<GameObject> objectPool))
         {
             objectPool = CreatePool(prefab, defaultPoolSize);
@@ -72,11 +70,10 @@ public class ObjectPooling : MonoBehaviour
 
         GameObject objToSpawn = objectPool.Dequeue();
 
-        // ถ้าตัวหัวคิวยังบินอยู่ แปลว่า pool หมด — สร้างเพิ่มแทนที่จะแย่งกระสุนที่ยังทำงานอยู่มาใช้
         if (objToSpawn.activeInHierarchy)
         {
             objectPool.Enqueue(objToSpawn);
-            objToSpawn = Instantiate(prefab);
+            objToSpawn = Instantiate(prefab, objToSpawn.transform.parent);
         }
 
         objToSpawn.SetActive(true);

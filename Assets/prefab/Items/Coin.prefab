@@ -166,6 +166,7 @@ GameObject:
   - component: {fileID: 1109227977395900402}
   - component: {fileID: 4147792724835997072}
   - component: {fileID: 8405601067222521051}
+  - component: {fileID: -9145783114267355169}
   m_Layer: 0
   m_Name: Coin
   m_TagString: item
@@ -238,7 +239,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 1
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -2140463606, guid: 878307a56a5fc1c4cb986abbfa68ac94, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 8094f013e1ef6ad49a6f6a073477df69, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -286,7 +287,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 2.56, y: 2.56}
+    oldSize: {x: 5.82, y: 4.98}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -364,3 +365,25 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   trail: {fileID: 1650855814099606983}
+--- !u!95 &-9145783114267355169
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3808125216207613239}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 8f82da9e611834547833f7a85b1a51f5, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0

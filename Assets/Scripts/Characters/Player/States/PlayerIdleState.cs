@@ -1,9 +1,20 @@
 using UnityEngine;
+using Player.Input;
 
 public class PlayerIdleState : State
 {
     public AnimationClip anim;
     public playerControl input;
+
+    public override bool CanEnter()
+    {
+        bool hasVelocity = rb.linearVelocity.sqrMagnitude > 0.1f;
+        bool hasMoveInput = userInput.instance.moveInput.sqrMagnitude > 0.01f;
+        bool isMoving = hasVelocity || hasMoveInput;
+
+        return !isMoving && !input.isDashing;
+    }
+
     public override void Enter()
     {
         animator.Play(anim.name);

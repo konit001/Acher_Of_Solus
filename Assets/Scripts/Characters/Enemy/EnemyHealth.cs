@@ -1,7 +1,14 @@
-using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.UI;
+
+[System.Serializable]
+public class lootItem
+{
+    public BaseItemData itemData;
+    public GameObject dropPrefab;
+    [Range(0f, 100f)] public int dropChance;
+    [Range(1f,50f)] public int dropAmount;
+}
 
 public class EnemyHealth : CharacterHealth
 {

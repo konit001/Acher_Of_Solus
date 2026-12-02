@@ -1,13 +1,16 @@
 using UnityEngine;
 
 [CreateAssetMenu(fileName = "New Ranged Weapon", menuName = "ItemData/Weapon/Ranged")]
-public class RangedWeaponData : weaponsData // สืบทอดจาก weaponsData ของคุณ
+public class RangedWeaponData : weaponsData
 {
-    [Header("Ranged Specific")]
+    [Header("Ranged Status")]
     public float rangedAttack;
-    public GameObject bulletPrefab; // กระสุนที่ใช้
+
+    [Header("Buller Setting")]
     public float bulletlifetime;
     public float bulletSpeed;
-    public float fireRate;          // ความเร็วในการยิงรัว
-    public int Enegy;             // จำนวนกระสุนในแม็กกาซีน
+    public float fireRate;
+
+    [Space(20)]
+    public GameObject bulletPrefab;
 }

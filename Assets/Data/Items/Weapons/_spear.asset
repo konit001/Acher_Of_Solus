@@ -14,28 +14,16 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MeleeWeaponData
   itemName: Spaer
   description: something ###@#@# From !@#!#$@
-  itemType: 5
+  itemType: 3
   itemImage: {fileID: 21300000, guid: 45d087fdc5112b24da039ffb5ff2249f, type: 3}
   autoCollect: 0
   weaponType: 1
-  weaponId: 1001
   elementType: 1
-  rarity: 0
   ElementalBonus: 2
   CritRate: 5
   CritDamage: 5
   Luck: 10
   level: 0
   levelData: {fileID: 11400000, guid: 1791a705ad9713148a1c93035855217e, type: 2}
-  first: {fileID: 0}
-  firstUnlockLevel: 1
-  second: {fileID: 0}
-  secondUnlockLevel: 1
-  third: {fileID: 0}
-  thirdUnlockLevel: 1
-  attackAnim: {fileID: 0}
-  hitEffectPrefab: {fileID: 0}
-  attackSfx: {fileID: 0}
+  skill: {fileID: 11400000, guid: 07e7b7bacc6046439c62224ec9b4b553, type: 2}
   MeleeAttack: 5
-  hitBoxSize: {x: 0, y: 0}
-  knockbackForce: 0

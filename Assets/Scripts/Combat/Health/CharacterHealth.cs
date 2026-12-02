@@ -8,7 +8,7 @@ public class DebuffHealth
 {
     public elementDebuffType debuffType;
     public Color colorImage;
-    public int priority; // higher wins when multiple debuffs are active at once
+    public int priority; 
 }
 
 public class CharacterHealth : MonoBehaviour , IDamageable
@@ -96,7 +96,6 @@ public class CharacterHealth : MonoBehaviour , IDamageable
         ApplyHighestPriorityColor();
     }
 
-    // picks the active debuff with the highest configured priority (Inspector-driven, not hardcoded)
     private void ApplyHighestPriorityColor()
     {
         DebuffHealth best = null;
@@ -122,8 +121,6 @@ public class CharacterHealth : MonoBehaviour , IDamageable
             default: return false;
         }
     }
-
-    // keeps the bar visible even if a configured color's alpha was left at 0
     private void SetFillColor(Color color)
     {
         color.a = 1f;

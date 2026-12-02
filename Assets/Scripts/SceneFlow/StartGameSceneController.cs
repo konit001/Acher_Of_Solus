@@ -1,7 +1,7 @@
 using UnityEngine;
-using UnityEngine.UI; // แก้ไขเป็น UnityEngine.UI
-using UnityEngine.SceneManagement; // เพิ่มอันนี้เข้ามาสำหรับคำสั่งเปลี่ยนฉาก
-using System.Collections; // เพิ่มอันนี้สำหรับ Coroutine
+using UnityEngine.UI;
+using UnityEngine.SceneManagement; 
+using System.Collections;
 
 public class StartGameSceneController : MonoBehaviour
 {
@@ -13,7 +13,6 @@ public class StartGameSceneController : MonoBehaviour
 
     void Start()
     {
-        // ผูกฟังก์ชันเข้ากับปุ่ม (เช็ค null ไว้กันลืมใส่ปุ่มใน Inspector)
         if (startButton != null) startButton.onClick.AddListener(OnStartGameClicked);
         if (galleryButton != null) galleryButton.onClick.AddListener(OnGalleryClicked);
         if (settingButton != null) settingButton.onClick.AddListener(OnSettingClicked);
@@ -23,25 +22,16 @@ public class StartGameSceneController : MonoBehaviour
     // ฟังก์ชันเมื่อกดปุ่ม Start
     public void OnStartGameClicked()
     {
-        // เรียก Coroutine เพื่อทำ Fade จอมืด ก่อนเปลี่ยนฉาก
         StartCoroutine(TransitionToGameScene());
     }
 
     private IEnumerator TransitionToGameScene()
     {
-        // 1. สั่ง FadeManager ให้เริ่มมืดลง
         if (FadeManager.instance != null)
         {
             FadeManager.instance.LoadSceneWithFade("1-1");
-
-            // 2. รอจนกว่า Fade จะทำงานเสร็จ
-            while (FadeManager.instance.IsFading)
-            {
-                yield return null;
-            }
+            yield break;
         }
-
-        SceneManager.LoadScene("1-1");
     }
 
     // ฟังก์ชันเมื่อกดปุ่ม Gallery

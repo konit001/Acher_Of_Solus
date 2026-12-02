@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f16f82502a42e5448c2b0e38528b305, type: 3}
+  m_Name: Main_BalanceCore
+  m_EditorClassIdentifier: Assembly-CSharp::PassiveNodeData
+  nodeId: 101
+  nodeName: Balance Core
+  description: Core of the balanced path. Strength in harmony. Attack +135.
+  icon: {fileID: 0}
+  nodeType: 0
+  status: 3
+  value: 135
+  cost: 0
+  requirements: []
+  subNodes:
+  - {fileID: 11400000, guid: ebf343dfacc7462bba9fa094f650973e, type: 2}
+  - {fileID: 11400000, guid: 3b57ae9099b94b0a8566df1eeb8a4692, type: 2}
+  - {fileID: 11400000, guid: b029fedb5ac648789d0f0620a13ce28e, type: 2}
+  normalNodes:
+  - {fileID: 11400000, guid: 1f3d3f1c84fc403d9555c0165454916f, type: 2}
+  - {fileID: 11400000, guid: bc8da28c53424496ba99298cfde99c67, type: 2}
+  - {fileID: 11400000, guid: 93cafab626da4c878c8c06647de2b076, type: 2}
+  - {fileID: 11400000, guid: 42f8898a566c4b818d5b004a7eddce17, type: 2}
+  - {fileID: 11400000, guid: b8449b6fe6934c15aff9e6c62717a676, type: 2}
+  - {fileID: 11400000, guid: f94859496ac8406987424f7be5bb2e8c, type: 2}
+  - {fileID: 11400000, guid: 6073c53e7fca4a0496cef0fb3e906bfc, type: 2}
+  - {fileID: 11400000, guid: 34e623b1f54244308be4693013e1a35a, type: 2}
+  - {fileID: 11400000, guid: 1e05420c695e2978560c10f9925ab159, type: 2}
+  - {fileID: 11400000, guid: d8b6e160f15c3442c6254e3efbb6d8b6, type: 2}

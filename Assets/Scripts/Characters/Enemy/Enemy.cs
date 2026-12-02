@@ -1,13 +1,11 @@
 using UnityEngine;
 
-// แทนที่ EnemyBase เดิม: mirror pattern เดียวกับ playerControl.cs
-// คือ Core subclass เป็นคนเรียก setupInstances() เอง + selectState() + stateMacines.state.Do() เอง
 public abstract class Enemy : Core, IMoveSpeedModifiable
 {
     public enemyStatus enemy;
 
     [Header("Enemy Type")]
-    public enemyType enemyType;
+    public EntityType enemyType;
 
     [Header("Patrol Settings")]
     public float patrolDir = 1f;
@@ -28,7 +26,6 @@ public abstract class Enemy : Core, IMoveSpeedModifiable
 
     protected virtual void Awake()
     {
-        // rb = GetComponent<Rigidbody2D>();
         startPoint = transform.position.x;
     }
 
@@ -54,25 +51,6 @@ public abstract class Enemy : Core, IMoveSpeedModifiable
     {
         selectState();
         stateMacines.state.Do();
-        // stateMacines.state.DoBranch();
-    }
-
-    // protected virtual void FixedUpdate()
-    // {
-    //     stateMacines.state.FixDoBranch();
-    // }
-
-    protected virtual void selectState()
-    {
-        // childStates เรียงตาม State.priority (มาก→น้อย) แล้วจาก Core.GetSortedChildStates()
-        foreach (State s in childStates)
-        {
-            if (s.CanEnter())
-            {
-                stateMacines.set(s);
-                return;
-            }
-        }
     }
 
     public virtual void flip()

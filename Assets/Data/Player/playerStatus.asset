@@ -16,11 +16,9 @@ MonoBehaviour:
   description: '-'
   level: 1
   exp: 0
+  PassiveSkillPoints: 0
   maxHealth: 1035
   stamina: 10
-  acceleration: 6
-  maxSpeed: 12
-  deceleration: 2
   baseAttack: 1350
   ElementalBonus: 20
   CritRate: 50
@@ -28,6 +26,3 @@ MonoBehaviour:
   Luck: 10
   Defend: 100
   ResistanceDamage: 56
-  dashSpeed: 45
-  dashDuration: 0.2
-  dashCooldown: 0.4

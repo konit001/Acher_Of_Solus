@@ -54,8 +54,8 @@ public class FadeManager : MonoBehaviour
 
     private IEnumerator FadeOutThenLoad(string sceneName)
     {
-        yield return FadeRoutine(1f, _fadeOutSpeed);   // fade out จนดำ
-        yield return SceneManager.LoadSceneAsync(sceneName);             // OnSceneLoaded จะ fade in ให้เอง
+        yield return FadeRoutine(1f, _fadeOutSpeed);    // fade out ระหว่างที่โหลดอยู่
+        AsyncOperation loading = SceneManager.LoadSceneAsync(sceneName);
     }
     // ==========================================================
 
