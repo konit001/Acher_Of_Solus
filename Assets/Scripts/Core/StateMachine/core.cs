@@ -44,6 +44,8 @@ public abstract class Core : MonoBehaviour
         childStates = GetSortedChildStates();
     }
 
-    private State[] GetSortedChildStates()
-        => GetComponentsInChildren<State>().OrderByDescending(s => s.priority).ToArray();
+        private State[] GetSortedChildStates()
+    {
+        return GetComponentsInChildren<State>().OrderByDescending(s => s.priority).ToArray();
+    }
 }
