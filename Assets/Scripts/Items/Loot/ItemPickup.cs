@@ -26,7 +26,7 @@ public class ItemPickup : MonoBehaviour, IInteractable
 
     private void Collect()
     {
-        if(itemData.itemType == ItemType.Coin)
+        if(itemData.itemType == ItemType.Coin && audioManager.Instance != null)
         {
             audioManager.Instance.PlayeSFX("Coin");
         }

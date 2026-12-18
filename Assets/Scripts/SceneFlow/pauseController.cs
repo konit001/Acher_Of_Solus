@@ -8,30 +8,28 @@ using UI.Input;
 public class PauseController : MonoBehaviour
 {
     [Header("UI Panels")]
-    [Tooltip("ลาก GameObject ที่เป็นตัวกรอบหน้าต่าง Pause ทั้งหมดมาใส่ช่องนี้")]
     [SerializeField] private GameObject pauseMenuPanel;
 
     [Header("Buttons")]
-    [SerializeField] private Button resumeButton;
+    [SerializeField] private Button ContinueButton;
     [SerializeField] private Button settingsButton;
     [SerializeField] private Button exitToMenuButton;
-    [SerializeField] private Button TestScenceButton;
-
-    [Header("Map")]
-    [SerializeField] private GameObject areaMap;
+    [SerializeField] private OptionController optionController;
 
     private bool isPaused = false;
 
     void Awake()
     {
+        optionController = FindAnyObjectByType<OptionController>();
         DontDestroyOnLoad(gameObject);
     }
 
     void Start()
     {
+
         if (pauseMenuPanel != null) pauseMenuPanel.SetActive(false);
 
-        if (resumeButton != null) resumeButton.onClick.AddListener(OnResumeClicked);
+        if (ContinueButton != null) ContinueButton.onClick.AddListener(OnResumeClicked);
         if (settingsButton != null) settingsButton.onClick.AddListener(OnSettingsClicked);
         if (exitToMenuButton != null) exitToMenuButton.onClick.AddListener(OnExitToMenuClicked);
     }
@@ -42,11 +40,7 @@ public class PauseController : MonoBehaviour
         {
             if (MenuPanelController.instance.IsPanelOpen)
             {
-                // Esc backs out of the area map first, then closes the menu
-                if (areaMap != null && areaMap.activeInHierarchy)
-                    MenuBarController.instance.OpenPage((int)UiPanelType.Map);
-                else
-                    MenuPanelController.instance.CloseAll();
+                MenuPanelController.instance.CloseAll();
                 return;
             }
 
@@ -71,7 +65,7 @@ public class PauseController : MonoBehaviour
 
     public void OnSettingsClicked()
     {
-        Debug.Log("เปิดหน้า Settings");
+        optionController.Open();
     }
 
     public void OnExitToMenuClicked()

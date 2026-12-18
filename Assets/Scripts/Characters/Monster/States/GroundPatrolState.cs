@@ -2,6 +2,7 @@ using UnityEngine;
 
 public class GroundPatrolState : patrolState
 {
+
     [Header("Checker")]
     public GameObject wallCheck;
     public GameObject groundCheck;
@@ -20,6 +21,13 @@ public class GroundPatrolState : patrolState
     public bool IsWall()
     {
         return Physics2D.OverlapCircle(wallCheck.transform.position, wallCheckRadius, wallLayer);
+    }
+    private void Update()
+    {
+        if (IsGrounded())
+        {
+            
+        }
     }
 
     public override void Do()

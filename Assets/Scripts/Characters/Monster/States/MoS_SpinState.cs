@@ -38,6 +38,9 @@ public class MoS_SpinState : State
     public AnimationClip PrepareAnim;
     public AnimationClip AttackAnim;
 
+    [Header("SFX")]
+    public AudioClip prepareSfx, attackSfx;
+
     [Header("Runtime State")]
     public bool isRest;
     public bool isWait;
@@ -143,6 +146,7 @@ public class MoS_SpinState : State
         {
             if (animator != null && PrepareAnim != null) animator.Play(PrepareAnim.name);
             MonsterRb.excludeLayers |= player;
+            audioManager.Instance?.PlayeSFX(prepareSfx);
 
             isRest = false;
             isWait = true;
@@ -154,6 +158,7 @@ public class MoS_SpinState : State
         if (prepareTimer <= 0 && restTimer <= 0)
         {
             if (animator != null && AttackAnim != null) animator.Play(AttackAnim.name);
+            audioManager.Instance?.PlayeSFX(attackSfx);
 
             float directionX = monsterCore.isFacingRight ? 1f : -1f;
             float directionY = 0f;

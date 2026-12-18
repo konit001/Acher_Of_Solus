@@ -68,4 +68,5 @@ public class SkillData : ScriptableObject
     public GameObject castEffectPrefab;
     public GameObject hitEffectPrefab;
     public AudioClip castSfx;
+    public AudioClip hitSfx;
 }

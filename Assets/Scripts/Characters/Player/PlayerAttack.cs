@@ -43,6 +43,7 @@ public class PlayerAttack : MonoBehaviour, IActionGate
 
         playerController.FaceAimDirection();
         attack.Attack(weapon, weapon.elementType);
+        audioManager.Instance?.PlayeSFX(weapon.attackSfx);
 
         float duration = 0f;
         if (weapon is RangedWeaponData gun) duration = gun.fireRate;

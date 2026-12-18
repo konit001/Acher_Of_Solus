@@ -71,6 +71,8 @@ public class SkillCaster : MonoBehaviour
     // Call to use Skill
     private void Cast(SkillData skill, SkillStage stage, Vector2 direction)
     {
+        audioManager.Instance?.PlayeSFX(skill.castSfx);
+
         if (skill.castEffectPrefab != null)
         {
             Instantiate(skill.castEffectPrefab, transform.position, Quaternion.identity, transform);
@@ -158,6 +160,7 @@ public class SkillCaster : MonoBehaviour
     private void Damage(MonsterHealth monster, SkillData skill, SkillStage stage, Vector3 hitPosition)
     {
         playerDamage.DealDamage(monster, skill.elementType, stage.damageMultiplier, skill.baseDamage);
+        audioManager.Instance?.PlayeSFX(skill.hitSfx);
 
         if (skill.hitEffectPrefab != null)
         {

@@ -26,6 +26,7 @@ MonoBehaviour:
   level: 0
   levelData: {fileID: 11400000, guid: 44003ab6a5a383048b4d1f0438909ca7, type: 2}
   skill: {fileID: 11400000, guid: 463debe3fb3f845418b9e50b78e7e86a, type: 2}
+  attackSfx: {fileID: 8300000, guid: 305e1cf26a7e2e64aaa0870c44c1d839, type: 3}
   rangedAttack: 50
   bulletlifetime: 2
   bulletSpeed: 60

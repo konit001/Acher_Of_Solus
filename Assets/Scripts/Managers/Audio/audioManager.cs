@@ -8,6 +8,13 @@ public class audioManager : MonoBehaviour
     public AudioSource musicSource, sfxSource;
     void Awake()
     {
+        // กลับมาซีนที่มี audio manager อีกรอบ ให้ใช้ตัวเดิมต่อ เพลงจะได้ไม่ซ้อน
+        if (Instance != null && Instance != this)
+        {
+            Destroy(gameObject);
+            return;
+        }
+
         Instance = this;
         DontDestroyOnLoad(gameObject);
     }
@@ -34,6 +41,11 @@ public class audioManager : MonoBehaviour
         {
             sfxSource.PlayOneShot(_sound.audioClip);
         }
+    }
+
+    public void PlayeSFX(AudioClip clip)
+    {
+        if (clip != null) sfxSource.PlayOneShot(clip);
     }
 
     public void ToggleMusic()

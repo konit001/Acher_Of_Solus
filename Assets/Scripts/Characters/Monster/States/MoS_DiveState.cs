@@ -34,6 +34,9 @@ public class MoS_DiveState : State
     public AnimationClip WindAnim;
     public AnimationClip ChargeAnim;
 
+    [Header("SFX")]
+    public AudioClip windSfx, chargeSfx, landSfx;
+
     [Header("Hit")]
     public Collider2D bodyCollider;
     public float groundRadius;
@@ -70,6 +73,7 @@ public class MoS_DiveState : State
         chargeTimer = chargeTime;
         OriginGravity = MonsterRb.gravityScale; 
         if (animator != null && WindAnim != null) animator.Play(WindAnim.name);
+        audioManager.Instance?.PlayeSFX(windSfx);
 
     }
 
@@ -115,6 +119,7 @@ public class MoS_DiveState : State
             if (windTimer <= 0)
             {
                 if (animator != null && ChargeAnim != null) animator.Play(ChargeAnim.name);
+                audioManager.Instance?.PlayeSFX(chargeSfx);
                 hasHit = false;
                 chargeTimer = chargeTime;
                 isAim = false;
@@ -145,6 +150,7 @@ public class MoS_DiveState : State
                 MonsterRb.excludeLayers &= ~player;
                 MonsterRb.gravityScale = OriginGravity;
                 MonsterRb.linearVelocity = Vector2.zero;
+                audioManager.Instance?.PlayeSFX(landSfx);
                 divesDone++;
                 aimTimer = maxAimTime;
                 windTimer = windUpTime;

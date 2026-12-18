@@ -60,6 +60,7 @@ public class playerControl : MonoBehaviour, IMoveSpeedModifiable
     public float dashSpeed = 45f;
     public float dashDuration = 0.2f;
     public float dashCooldown = 0.4f;
+    public AudioClip dashSfx;
 
     void Awake()
     {
@@ -206,6 +207,7 @@ public class playerControl : MonoBehaviour, IMoveSpeedModifiable
     {
         canDash = false;
         isDashing = true;
+        audioManager.Instance?.PlayeSFX(dashSfx);
 
         float originGravity = rb.gravityScale;
         rb.gravityScale = 0f;

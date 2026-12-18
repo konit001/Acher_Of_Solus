@@ -26,4 +26,6 @@ MonoBehaviour:
   level: 0
   levelData: {fileID: 11400000, guid: 1791a705ad9713148a1c93035855217e, type: 2}
   skill: {fileID: 11400000, guid: 07e7b7bacc6046439c62224ec9b4b553, type: 2}
+  attackSfx: {fileID: 8300000, guid: b11f75588513e104887cc35e766d3c85, type: 3}
   MeleeAttack: 5
+  attackCooldown: 1

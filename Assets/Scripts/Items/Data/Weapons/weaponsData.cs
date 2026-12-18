@@ -17,4 +17,7 @@ public class weaponsData : BaseItemData
 
     [Header("Skill")]
     public SkillData skill;
+
+    [Header("SFX")]
+    public AudioClip attackSfx;
 }

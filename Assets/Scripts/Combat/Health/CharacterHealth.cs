@@ -49,6 +49,7 @@ public class CharacterHealth : MonoBehaviour , IDamageable
     public HitEffect[] hitEffects;
     public float HitDuration;
     public float KnockBack;
+    public AudioClip hurtSfx;
     public Vector2? knockBackFrom;
     private Rigidbody2D hitBody;
     private Coroutine onFlashHit;
@@ -90,6 +91,7 @@ public class CharacterHealth : MonoBehaviour , IDamageable
             Vector2 direction = ((Vector2)transform.position - knockBackFrom.Value).normalized;
             transform.position += (Vector3)(direction * KnockBack);
             knockBackFrom = null;
+            audioManager.Instance?.PlayeSFX(hurtSfx);
         }
 
         if (onFlashHit != null) StopCoroutine(onFlashHit);

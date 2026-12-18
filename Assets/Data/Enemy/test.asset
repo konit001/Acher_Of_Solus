@@ -14,12 +14,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::enemyStatus
   characterName: 
   description: 
-  enemyType: 0
+  monsterType: 0
   elementType: 1
   ExpReward: 10000
   isBoss: 0
   maxHealth: 999999
-  basespeed: 0
+  basespeed: 1
   stamina: 0
   baseAttack: 0
   ElementalBonus: 0

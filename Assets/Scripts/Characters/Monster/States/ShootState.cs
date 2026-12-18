@@ -3,6 +3,7 @@ using UnityEngine;
 public class ShootState : State
 {
     public AnimationClip shootAnim;
+    public AudioClip shootSfx;
     public MonsterAggro aggro;
 
     [Header("Burst Fire")]
@@ -164,5 +165,7 @@ public class ShootState : State
                 monsterCore.combat.DealDamage(playerHealth);
             }
         });
+
+        audioManager.Instance?.PlayeSFX(shootSfx);
     }
 }

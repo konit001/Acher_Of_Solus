@@ -9,6 +9,7 @@ public class StartGameSceneController : MonoBehaviour
     [SerializeField] private Button settingButton;
     [SerializeField] private Button exitButton;
     [SerializeField] private GameObject slotPanel;
+    [SerializeField] private OptionController optionController;
 
 
     void Start()
@@ -35,6 +36,7 @@ public class StartGameSceneController : MonoBehaviour
 
     public void OnSettingClicked()
     {
+        optionController.Open();
     }
 
     // ฟังก์ชันเมื่อกดปุ่ม Exit
