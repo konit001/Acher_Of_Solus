@@ -20,11 +20,12 @@ public class PlayerDamage : MonoBehaviour
         public float attack, elementalBonus, critRate, critDamage, luck;
     }
 
-    public void DealDamage(EnemyHealth target, ElementType element, float multiple, float bonusDamage = 0f)
+    public void DealDamage(MonsterHealth target, ElementType element, float multiple, float bonusDamage = 0f)
     {
         AttackStats attack = BuildAttackStats(element, bonusDamage);
-        DamageResult result = DamageCalculator.Calculate(attack, BuildDefenseStats(target.enemy), multiple, elementalChart);
+        DamageResult result = DamageCalculator.Calculate(attack, BuildDefenseStats(target.monster), multiple, elementalChart);
 
+        target.knockBackFrom = transform.position;
         target.TakeDamage(result.finalDamage, ElementalManager.GetElementColor(result.element), result.isCrit);
 
         if (target.IsAlive)
@@ -80,7 +81,7 @@ public class PlayerDamage : MonoBehaviour
         return stats;
     }
 
-    private DefenseStats BuildDefenseStats(enemyStatus target)
+    private DefenseStats BuildDefenseStats(MonsterStatus target)
     {
         return new DefenseStats
         {

@@ -13,12 +13,24 @@ public class PlayerAttack : MonoBehaviour, IActionGate
     public bool CanAct { get; set; } = true;
     public bool IsBusy => weaponAttacks.Any(a => a.IsBusy);
 
+    private float[] cooldown = new float[2];    
+    private float[] cooldownTotal = new float[2];   
+
     private void Update()
     {
-        if (!CanAct || IsBusy) return;
+        foreach (WeaponSocket socket in equipment._WeaponSlot)
+        {
+            int i = (int)socket.hand;
+            cooldown[i] = Mathf.Max(0f, cooldown[i] - Time.deltaTime);
 
-        if (userInput.instance.attackLeftInput) PerformAttack(Hand.Left);
-        else if (userInput.instance.attackRightInput) PerformAttack(Hand.Right);
+            if (socket.hudSlot != null)
+                socket.hudSlot.SetCooldown(cooldown[i], cooldownTotal[i]);
+        }
+
+
+        if (!CanAct || IsBusy) return;
+        if (userInput.instance.attackLeftInput && cooldown[(int)Hand.Left] <= 0f) PerformAttack(Hand.Left);
+        else if (userInput.instance.attackRightInput && cooldown[(int)Hand.Right] <= 0f) PerformAttack(Hand.Right);
     }
 
     private void PerformAttack(Hand hand)
@@ -31,5 +43,12 @@ public class PlayerAttack : MonoBehaviour, IActionGate
 
         playerController.FaceAimDirection();
         attack.Attack(weapon, weapon.elementType);
+
+        float duration = 0f;
+        if (weapon is RangedWeaponData gun) duration = gun.fireRate;
+        else if (weapon is MeleeWeaponData melee) duration = melee.attackCooldown;
+
+        cooldown[(int)hand] = duration;
+        cooldownTotal[(int)hand] = duration;
     }
 }

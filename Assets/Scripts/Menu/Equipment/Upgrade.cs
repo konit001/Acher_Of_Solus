@@ -19,7 +19,7 @@ public class Upgrade : MonoBehaviour
     public RectTransform _SkillRowParent;
     public SkillRow _SkillRowPrefab;
 
-    private Dictionary<BaseItemData, int> Level = new Dictionary<BaseItemData, int>();
+    public Dictionary<BaseItemData, int> Level = new Dictionary<BaseItemData, int>();
     private List<MaterialSlot> materialRows = new List<MaterialSlot>();
     private List<SkillRow> skillRows = new List<SkillRow>();
     public event System.Action OnLevelChanged;

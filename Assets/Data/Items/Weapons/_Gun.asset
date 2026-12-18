@@ -29,5 +29,5 @@ MonoBehaviour:
   rangedAttack: 50
   bulletlifetime: 2
   bulletSpeed: 60
-  fireRate: 5
+  fireRate: 1
   bulletPrefab: {fileID: 6980780959386482711, guid: d94ce84abed2a5f419c16f3c07e4a59e, type: 3}

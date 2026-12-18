@@ -40,7 +40,11 @@ public class Interact : MonoBehaviour
 
         if (canInteract)
         {
-            Vector3 promptPosition = currentTarget.transform.position + promptOffset;
+            // วัตถุที่มี child ชื่อ PromptPoint จะใช้จุดนั้นแทน offset กลาง
+            Transform promptPoint = currentTarget.transform.Find("PromptPoint");
+            Vector3 promptPosition = promptPoint != null
+                ? promptPoint.position
+                : currentTarget.transform.position + promptOffset;
 
             if (activePrompt == null || !activePrompt.activeInHierarchy)
             {

@@ -45,5 +45,4 @@ public class CursorManager : MonoBehaviour
         }
     }
 
-    // Void OnDrawGizmoz(){}
 }

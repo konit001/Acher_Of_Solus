@@ -8,6 +8,7 @@ public class PassiveLine : MonoBehaviour
     public float thickness = 10f;
     Image image;
 
+ 
     public void Setup(PassiveNode fromNode, PassiveNode toNode)
     {
         from = fromNode;

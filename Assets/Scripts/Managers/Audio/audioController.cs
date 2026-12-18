@@ -4,7 +4,7 @@ using UnityEngine.UI;
 
 public class audioController : MonoBehaviour
 {
-    public Slider _musicSlider, _sfxSlider;
+    public Scrollbar _MasterSlider, _musicSlider, _sfxSlider;
 
     public void ToggleMusic()
 
@@ -17,6 +17,13 @@ public class audioController : MonoBehaviour
     {
         audioManager.Instance.ToggleSFX();
     }
+    public void MasterVolume()
+
+    {
+        audioManager.Instance.MusicVolume(_MasterSlider.value);
+        audioManager.Instance.SFXVolume(_MasterSlider.value);
+    }
+
 
     public void MusicVolume()
 

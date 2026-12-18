@@ -5,4 +5,6 @@ public class MeleeWeaponData : weaponsData
 {
     [Header("Melee Status")]
     public float MeleeAttack;
+    public float attackCooldown = 1f;
+
 }

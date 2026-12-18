@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 7381007836048411999}
   - component: {fileID: 815450187504364050}
   - component: {fileID: 1194236524460526228}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: PlayerBullet
   m_TagString: PlayerBullet
   m_Icon: {fileID: 0}
@@ -131,7 +131,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 4.09, y: 3.88}
+    oldSize: {x: 5.4533334, y: 5.173333}
     newSize: {x: 4.09, y: 3.88}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -151,3 +151,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ce5cb2840f0aadc44bf44882027d55c0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Projectile
+  animator: {fileID: 0}
+  rb: {fileID: 0}
+  childStates: []
+  bullet: {fileID: 0}
+  obstacleLayers:
+    serializedVersion: 2
+    m_Bits: 64

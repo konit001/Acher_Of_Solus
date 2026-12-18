@@ -26,7 +26,7 @@ public class PassiveNode : MonoBehaviour, IPointerClickHandler, IPointerDownHand
     public Image progressImage;
     public float holdTime = 1f;
     private float holdTimer;
-    bool isHolding;
+    public bool isHolding;
     Coroutine holdRoutine;
     Coroutine drainRoutine;
     public float drainSpeed = 2f;

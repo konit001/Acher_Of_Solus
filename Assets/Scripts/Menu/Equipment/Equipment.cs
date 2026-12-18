@@ -61,7 +61,7 @@ public class Equipment : MonoBehaviour
     public GameObject _SlotPrefab;
 
     [Space(20)]
-    public Button _CloseArea; 
+    public Button _CloseArea;
 
     private Dictionary<BaseItemData, int> amounts = new Dictionary<BaseItemData, int>();
     private Dictionary<BaseItemData, ItemSlot> slots = new Dictionary<BaseItemData, ItemSlot>();
@@ -70,7 +70,7 @@ public class Equipment : MonoBehaviour
     void Awake()
     {
         _CloseArea.onClick.AddListener(CloseUpgradeLayout);
-        
+
         foreach (WeaponSocket socket in _WeaponSlot)
         {
             socket.menuSlot.OnSelected = item => ShowData(item, true);
@@ -122,7 +122,7 @@ public class Equipment : MonoBehaviour
         OnChanged?.Invoke();
     }
     // Remote item slot when equip
-    private void RemoveItem(BaseItemData item, int amount = 1)
+    public void RemoveItem(BaseItemData item, int amount = 1)
     {
         if (item == null || !amounts.ContainsKey(item)) return;
         amounts[item] -= amount;
@@ -192,12 +192,14 @@ public class Equipment : MonoBehaviour
     void OnDisable() => CloseUpgradeLayout();
 
     // Equip waepon and artifact ( button )
-    public void Equip(BaseItemData item)
+    public void Equip(BaseItemData item, Hand? hand = null)
     {
         if (item == null) return;
         if (item.itemType == ItemType.Weapon)
         {
-            var Target = _WeaponSlot.FirstOrDefault(s => s.item == null) ?? _WeaponSlot[0];
+            var Target = hand.HasValue
+    ? _WeaponSlot.First(s => s.hand == hand.Value)
+    : _WeaponSlot.FirstOrDefault(s => s.item == null) ?? _WeaponSlot[0];
 
             if (Target.item != null) AddEquipmentItem(Target.item);
 
@@ -270,5 +272,11 @@ public class Equipment : MonoBehaviour
             socket.menuSlot.Set(skill, unlocked);
             socket.hudSlot.Set(skill, unlocked);
         }
+    }
+
+    // How Many Item in Equipment's Inventory
+    public int GetAmount(BaseItemData item)
+    {
+        return item != null && amounts.TryGetValue(item, out int amount) ? amount : 0;
     }
 }

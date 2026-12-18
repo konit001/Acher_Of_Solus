@@ -532,12 +532,12 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 701
-        y: 240
-        width: 96
-        height: 75
+        y: 152
+        width: 241
+        height: 163
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0, y: 0}
+      border: {x: 95, y: 72, z: 108, w: 77}
       customData: 
       outline: []
       physicsShape: []
@@ -545,28 +545,6 @@ TextureImporter:
       bones: []
       spriteID: bd24263b3945b67418e7886ac5fff571
       internalID: 1540529829
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: GlobalUI_Set02_20
-      rect:
-        serializedVersion: 2
-        x: 838
-        y: 239
-        width: 105
-        height: 76
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 6c0b43af773f24249aec18192f3b224c
-      internalID: 77521006
       vertices: []
       indices: 
       edges: []
@@ -664,9 +642,9 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 76
-        y: 128
+        y: 189
         width: 510
-        height: 115
+        height: 54
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -677,50 +655,6 @@ TextureImporter:
       bones: []
       spriteID: 7b7cde717d854c64ca46dd71f436cc70
       internalID: 611117455
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: GlobalUI_Set02_26
-      rect:
-        serializedVersion: 2
-        x: 701
-        y: 151
-        width: 97
-        height: 69
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: a9a1df81ea6d49840b39a2d4d464eaf5
-      internalID: -1968821887
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: GlobalUI_Set02_27
-      rect:
-        serializedVersion: 2
-        x: 848
-        y: 151
-        width: 95
-        height: 70
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 5c119703b85dd7449a4da6c66464d3e4
-      internalID: 1608692457
       vertices: []
       indices: 
       edges: []
@@ -820,7 +754,7 @@ TextureImporter:
         x: 66
         y: 21
         width: 550
-        height: 110
+        height: 108
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -999,7 +933,7 @@ TextureImporter:
         height: 44
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
+      border: {x: 117, y: 0, z: 117, w: 0}
       customData: 
       outline: []
       physicsShape: []
@@ -1007,6 +941,28 @@ TextureImporter:
       bones: []
       spriteID: 717f2cc8ca479ad4684ff078fc847ef4
       internalID: 1881313526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GlobalUI_Set02_41
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 131
+        width: 510
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 224, y: 0, z: 225, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba88820cc18366145a724823adcabd17
+      internalID: 1213462480
       vertices: []
       indices: 
       edges: []
@@ -1063,6 +1019,7 @@ TextureImporter:
       GlobalUI_Set02_39: 2039348791
       GlobalUI_Set02_4: 287156850
       GlobalUI_Set02_40: 1881313526
+      GlobalUI_Set02_41: 1213462480
       GlobalUI_Set02_5: -382229535
       GlobalUI_Set02_6: -1495835011
       GlobalUI_Set02_7: 1820395309

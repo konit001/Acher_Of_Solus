@@ -6,21 +6,22 @@ public class SpearWeaponAttack : WeaponAttack
 {
     [Header("References")]
     public BoxCollider2D attackHitbox;
-    public LayerMask enemyLayers;
+    [UnityEngine.Serialization.FormerlySerializedAs("enemyLayers")]
+    public LayerMask monsterLayers;
     public PlayerDamage playerDamage;
 
     private ElementType currentElement;
 
-    private ContactFilter2D enemyFilter;
+    private ContactFilter2D monsterFilter;
     private List<Collider2D> overlapResults = new List<Collider2D>();
-    private HashSet<EnemyHealth> hitAlready = new HashSet<EnemyHealth>();
+    private HashSet<MonsterHealth> hitAlready = new HashSet<MonsterHealth>();
 
     private void Awake()
     {
-        enemyFilter = new ContactFilter2D
+        monsterFilter = new ContactFilter2D
         {
             useLayerMask = true,
-            layerMask = enemyLayers,
+            layerMask = monsterLayers,
             useTriggers = true
         };
     }
@@ -50,15 +51,15 @@ public class SpearWeaponAttack : WeaponAttack
         hitAlready.Clear();
         overlapResults.Clear();
 
-        int hitCount = attackHitbox.Overlap(enemyFilter, overlapResults);
+        int hitCount = attackHitbox.Overlap(monsterFilter, overlapResults);
 
         for (int i = 0; i < hitCount; i++)
         {
-            EnemyHealth hitEnemyHealth = overlapResults[i].GetComponentInParent<EnemyHealth>();
+            MonsterHealth hitMonsterHealth = overlapResults[i].GetComponentInParent<MonsterHealth>();
 
-            if (hitEnemyHealth != null && hitAlready.Add(hitEnemyHealth))
+            if (hitMonsterHealth != null && hitAlready.Add(hitMonsterHealth))
             {
-                playerDamage.DealDamage(hitEnemyHealth, currentElement, 0.25f);
+                playerDamage.DealDamage(hitMonsterHealth, currentElement, 0.25f);
             }
         }
     }

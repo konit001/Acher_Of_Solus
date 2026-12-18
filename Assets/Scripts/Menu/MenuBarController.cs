@@ -14,6 +14,10 @@ public class MenuBarController : MonoBehaviour
     public static MenuBarController instance;
 
     [SerializeField] private MenuPage[] pages;
+    [Header("Map Page")]
+    [SerializeField] private GameObject _FullMap;
+    [SerializeField] private GameObject _AreaMap;
+
     private int currentIndex = -1;
 
     public bool IsAnyPageOpen => currentIndex != -1;
@@ -42,6 +46,8 @@ public class MenuBarController : MonoBehaviour
 
     public void OpenPage(int index)
     {
+        _AreaMap.SetActive(false);
+        _FullMap.SetActive(true);
         for (int i = 0; i < pages.Length; i++)
         {
             pages[i].page.SetActive(i == index);

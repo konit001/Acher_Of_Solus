@@ -24,8 +24,7 @@ public class WarpManager : MonoBehaviour
     IEnumerator StartCoroutine()
     {
         playerPosition();
-        FadeManager.instance.LoadSceneWithFade(warpSceneName);
-        SceneManager.LoadScene(warpSceneName);
+        LoadingManager.instance.LoadSceneWithFade(warpSceneName);
         yield return null;
     }
 }

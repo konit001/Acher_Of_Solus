@@ -211,8 +211,8 @@ public class playerControl : MonoBehaviour, IMoveSpeedModifiable
         rb.gravityScale = 0f;
 
         int playerLayer = LayerMask.NameToLayer("Player");
-        int enemyLayer = LayerMask.NameToLayer("Enemy");
-        Physics2D.IgnoreLayerCollision(playerLayer, enemyLayer, true);
+        int monsterLayer = LayerMask.NameToLayer("Enemy");
+        Physics2D.IgnoreLayerCollision(playerLayer, monsterLayer, true);
 
         Vector2 dashVelocity;
         if (userInput.instance.moveInput != Vector2.zero)
@@ -237,7 +237,7 @@ public class playerControl : MonoBehaviour, IMoveSpeedModifiable
             yield return new WaitForFixedUpdate();
         }
 
-        Physics2D.IgnoreLayerCollision(playerLayer, enemyLayer, false);
+        Physics2D.IgnoreLayerCollision(playerLayer, monsterLayer, false);
         trailRenderer.emitting = false;
         isDashing = false;
         rb.gravityScale = originGravity;

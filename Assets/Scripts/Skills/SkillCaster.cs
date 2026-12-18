@@ -12,7 +12,8 @@ public class SkillCaster : MonoBehaviour
     public PlayerDamage playerDamage;
     public PlayerAttack playerAttack;
     public playerControl playerController;
-    public LayerMask enemyLayers;
+    [UnityEngine.Serialization.FormerlySerializedAs("enemyLayers")]
+    public LayerMask monsterLayers;
 
     [Header("Wave")]
     public Transform attackPoint;
@@ -115,8 +116,8 @@ public class SkillCaster : MonoBehaviour
 
             projectile.Setup(wave.speed, wave.lifeTime, wave.targetLayers, hit =>
             {
-                EnemyHealth enemy = hit.GetComponentInParent<EnemyHealth>();
-                if (enemy != null) Damage(enemy, skill, stage, hit.transform.position);
+                MonsterHealth monster = hit.GetComponentInParent<MonsterHealth>();
+                if (monster != null) Damage(monster, skill, stage, hit.transform.position);
             });
         }
     }
@@ -137,14 +138,14 @@ public class SkillCaster : MonoBehaviour
 
     private void DamageInCircle(Vector2 center, float radius, SkillData skill, SkillStage stage, float knockback)
     {
-        HashSet<EnemyHealth> hitAlready = new HashSet<EnemyHealth>();
+        HashSet<MonsterHealth> hitAlready = new HashSet<MonsterHealth>();
 
-        foreach (Collider2D hit in Physics2D.OverlapCircleAll(center, radius, enemyLayers))
+        foreach (Collider2D hit in Physics2D.OverlapCircleAll(center, radius, monsterLayers))
         {
-            EnemyHealth enemy = hit.GetComponentInParent<EnemyHealth>();
-            if (enemy == null || !hitAlready.Add(enemy)) continue;
+            MonsterHealth monster = hit.GetComponentInParent<MonsterHealth>();
+            if (monster == null || !hitAlready.Add(monster)) continue;
 
-            Damage(enemy, skill, stage, hit.transform.position);
+            Damage(monster, skill, stage, hit.transform.position);
 
             Rigidbody2D body = hit.GetComponentInParent<Rigidbody2D>();
             if (knockback > 0f && body != null)
@@ -154,9 +155,9 @@ public class SkillCaster : MonoBehaviour
         }
     }
 
-    private void Damage(EnemyHealth enemy, SkillData skill, SkillStage stage, Vector3 hitPosition)
+    private void Damage(MonsterHealth monster, SkillData skill, SkillStage stage, Vector3 hitPosition)
     {
-        playerDamage.DealDamage(enemy, skill.elementType, stage.damageMultiplier, skill.baseDamage);
+        playerDamage.DealDamage(monster, skill.elementType, stage.damageMultiplier, skill.baseDamage);
 
         if (skill.hitEffectPrefab != null)
         {

@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8602575227766506839}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Behaviour
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -43,7 +43,7 @@ GameObject:
   - component: {fileID: 4343493945751541874}
   - component: {fileID: 7041523123875966287}
   - component: {fileID: 4112983372785977550}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Front
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -157,7 +157,7 @@ GameObject:
   - component: {fileID: 2082980851534851623}
   - component: {fileID: 3330487984941607680}
   - component: {fileID: 7706777942812585755}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Back
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -272,7 +272,7 @@ GameObject:
   - component: {fileID: 3365082525324371856}
   - component: {fileID: 4165940497501762132}
   - component: {fileID: 6870579869770391475}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Visual
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -434,7 +434,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1818369287747141996}
   - component: {fileID: 813206045550572081}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Skill_Bullet01
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -471,7 +471,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Projectile
   animator: {fileID: 4165940497501762132}
   rb: {fileID: 0}
+  childStates:
+  - {fileID: 772078816676904823}
   bullet: {fileID: 772078816676904823}
+  obstacleLayers:
+    serializedVersion: 2
+    m_Bits: 64
 --- !u!1 &8256806091114716410
 GameObject:
   m_ObjectHideFlags: 0
@@ -482,7 +487,7 @@ GameObject:
   m_Component:
   - component: {fileID: 6651475443606736079}
   - component: {fileID: 772078816676904823}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Bullet
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -516,5 +521,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: aadd7914471d9854e86f141de9619769, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BulletState
-  parent: {fileID: 772078816676904823}
+  priority: 0
+  layer: 0
   anim: {fileID: 7400000, guid: 221544389b7276149add5e0b67136999, type: 2}

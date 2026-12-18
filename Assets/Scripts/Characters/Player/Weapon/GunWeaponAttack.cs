@@ -5,10 +5,11 @@ public class GunWeaponAttack : WeaponAttack
 {
     [Header("References")]
     public Transform attackPoint;
-    public LayerMask enemyLayers;
+    [UnityEngine.Serialization.FormerlySerializedAs("enemyLayers")]
+    public LayerMask monsterLayers;
     public playerControl playerController;
     public PlayerDamage playerDamage;
-    
+    public float shootLockTime = 0.2f;
     public int ShotCount { get; private set; }
 
     public override void Attack(weaponsData weapon, ElementType element)
@@ -29,10 +30,10 @@ public class GunWeaponAttack : WeaponAttack
             Projectile bulletScript = bulletObj.GetComponent<Projectile>();
             if (bulletScript != null)
             {
-                bulletScript.Setup(gunData.bulletSpeed, gunData.bulletlifetime, enemyLayers, (hitCollider) =>
+                bulletScript.Setup(gunData.bulletSpeed, gunData.bulletlifetime, monsterLayers, (hitCollider) =>
                 {
-                    EnemyHealth enemy = hitCollider.GetComponentInParent<EnemyHealth>();
-                    if (enemy != null) playerDamage.DealDamage(enemy, element, 0.1f);   // element เก็บค่า ณ ตอนยิง กันโดนทับด้วยการกดครั้งถัดไป
+                    MonsterHealth monster = hitCollider.GetComponentInParent<MonsterHealth>();
+                    if (monster != null) playerDamage.DealDamage(monster, element, 0.1f);   // element เก็บค่า ณ ตอนยิง กันโดนทับด้วยการกดครั้งถัดไป
                 });
             }
         }
@@ -44,7 +45,7 @@ public class GunWeaponAttack : WeaponAttack
     {
         IsBusy = true;
 
-        yield return new WaitForSeconds(1f / fireRate);
+        yield return new WaitForSeconds(Mathf.Min(fireRate, shootLockTime));
 
         IsBusy = false;
     }

@@ -13,11 +13,12 @@ public class PauseController : MonoBehaviour
 
     [Header("Buttons")]
     [SerializeField] private Button resumeButton;
-    [SerializeField] private Button inventoryButton;
-    [SerializeField] private Button mapButton;
     [SerializeField] private Button settingsButton;
     [SerializeField] private Button exitToMenuButton;
     [SerializeField] private Button TestScenceButton;
+
+    [Header("Map")]
+    [SerializeField] private GameObject areaMap;
 
     private bool isPaused = false;
 
@@ -41,7 +42,11 @@ public class PauseController : MonoBehaviour
         {
             if (MenuPanelController.instance.IsPanelOpen)
             {
-                MenuPanelController.instance.CloseAll();
+                // Esc backs out of the area map first, then closes the menu
+                if (areaMap != null && areaMap.activeInHierarchy)
+                    MenuBarController.instance.OpenPage((int)UiPanelType.Map);
+                else
+                    MenuPanelController.instance.CloseAll();
                 return;
             }
 
@@ -71,21 +76,12 @@ public class PauseController : MonoBehaviour
 
     public void OnExitToMenuClicked()
     {
-        Time.timeScale = 1f;
-        StartCoroutine(TransitionToMainMenu());
+        OnResumeClicked();
+
+        if (LoadingManager.instance != null)
+            LoadingManager.instance.LoadSceneWithFade("StartGame");
+        else
+            SceneManager.LoadScene("StartGame");
     }
 
-    private IEnumerator TransitionToMainMenu()
-    {
-        if (FadeManager.instance != null)
-        {
-            FadeManager.instance.LoadSceneWithFade("StartGame");
-            while (FadeManager.instance.IsFading)
-            {
-                yield return null;
-            }
-        }
-        SceneManager.LoadScene("StartGame");
-    }
-    
 }

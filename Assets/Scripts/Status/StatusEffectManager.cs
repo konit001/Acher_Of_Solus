@@ -17,7 +17,8 @@ public class StatusEffectManager : MonoBehaviour
     public List<StatusEffectEntry> Effect = new List<StatusEffectEntry>();
 
     public StatusEffectController Player;
-    public List<StatusEffectController> Enemy = new List<StatusEffectController>();
+    [UnityEngine.Serialization.FormerlySerializedAs("Enemy")]
+    public List<StatusEffectController> Monsters = new List<StatusEffectController>();
 
     [Header("Debug")]
     public bool debugApplyOnHit = true;   // ปิด log ได้จาก Inspector เมื่อไล่เสร็จแล้ว
@@ -35,12 +36,12 @@ public class StatusEffectManager : MonoBehaviour
             Player = playerObject.GetComponent<StatusEffectController>();
         }
 
-        GameObject[] EnemyObjects = GameObject.FindGameObjectsWithTag("Enemy");
-        foreach (GameObject enemyObject in EnemyObjects)
+        GameObject[] monsterObjects = GameObject.FindGameObjectsWithTag("Enemy");
+        foreach (GameObject monsterObject in monsterObjects)
         {
-            StatusEffectController controller = enemyObject.GetComponent<StatusEffectController>();
+            StatusEffectController controller = monsterObject.GetComponent<StatusEffectController>();
             if (controller != null)
-                Enemy.Add(controller);
+                Monsters.Add(controller);
         }
     }
 
@@ -107,7 +108,7 @@ public class StatusEffectManager : MonoBehaviour
         if (effectSO == null) return;
 
         Player?.ApplyEffect(effectSO);
-        if (Enemy.Count > 0) Enemy[0]?.ApplyEffect(effectSO);
+        if (Monsters.Count > 0) Monsters[0]?.ApplyEffect(effectSO);
     }
 #endif
 }

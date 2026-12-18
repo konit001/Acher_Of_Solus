@@ -12,21 +12,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 847d5da6a7f89924c80019ec669420b0, type: 3}
   m_Name: _Boss01
   m_EditorClassIdentifier: Assembly-CSharp::enemyStatus
-  characterName: Queen of oyster
+  characterName: Queen of shell
   description: 
-  enemyType: 2
-  elementType: 0
+  monsterType: 2
+  elementType: 3
   ExpReward: 200
   isBoss: 1
-  maxHealth: 0
-  basespeed: 0
+  maxHealth: 4536
+  basespeed: 5
   stamina: 0
-  baseAttack: 0
-  ElementalBonus: 0
+  baseAttack: 129
+  ElementalBonus: 51
   CritRate: 0
   CritDamage: 0
   Luck: 0
-  Defend: 0
-  ResistanceDamage: 0
-  ElementalResistance: 0
-  CritDamageResistance: 0
+  Defend: 1209
+  ResistanceDamage: 18.7
+  ElementalResistance: 8
+  CritDamageResistance: 14.3

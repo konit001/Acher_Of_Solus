@@ -11,6 +11,14 @@ public class DebuffHealth
     public int priority; 
 }
 
+
+[System.Serializable]
+public class HitEffect
+{
+    public SpriteRenderer sprite;
+    public Material OriginMat;
+
+}
 public class CharacterHealth : MonoBehaviour , IDamageable
 {
     [Header("HealthBar Image")]
@@ -26,6 +34,7 @@ public class CharacterHealth : MonoBehaviour , IDamageable
     protected Coroutine trailCoroutine;
 
     public float MaxHealth => maxHealth;
+    public float CurrentHp => currentHp;
     public bool IsAlive => currentHp > 0f;
 
     [Header("Debuff Settings")]
@@ -34,12 +43,33 @@ public class CharacterHealth : MonoBehaviour , IDamageable
     public bool isFreeze;
     public bool isPoison;
     public bool isParalyzed;
-    
+
+    [Header("Hit Settings")]
+    public Material HitMaterial;
+    public HitEffect[] hitEffects;
+    public float HitDuration;
+    public float KnockBack;
+    public Vector2? knockBackFrom;
+    private Rigidbody2D hitBody;
+    private Coroutine onFlashHit;
+
+    [Header("IFrame Settings")]
+    public Rigidbody2D rb;
+    public float IFrameDuration;
+    public LayerMask IgnoreLayer;
+    private Coroutine iFrame;
+
 
     protected virtual void Start()
     {
         fillHp.color = normalColor;
         currentHp = maxHealth;
+
+        hitBody = GetComponentInParent<Rigidbody2D>();
+        foreach (HitEffect effect in hitEffects)
+        {
+            effect.OriginMat = effect.sprite.sharedMaterial;
+        }
     }
 
     protected virtual void Update()
@@ -54,6 +84,19 @@ public class CharacterHealth : MonoBehaviour , IDamageable
     {
         currentHp -= damage;
         updateHealthBar();
+
+        if (knockBackFrom.HasValue)
+        {
+            Vector2 direction = ((Vector2)transform.position - knockBackFrom.Value).normalized;
+            transform.position += (Vector3)(direction * KnockBack);
+            knockBackFrom = null;
+        }
+
+        if (onFlashHit != null) StopCoroutine(onFlashHit);
+        onFlashHit = StartCoroutine(OnFlashHit());
+
+        if (iFrame != null) StopCoroutine(iFrame);
+        iFrame = StartCoroutine(OnIFrame());
 
         if (trailCoroutine != null)
         {
@@ -130,5 +173,31 @@ public class CharacterHealth : MonoBehaviour , IDamageable
     protected virtual void Die()
     {
         Destroy(gameObject);
+    }
+
+    public IEnumerator OnFlashHit()
+    {
+
+        if (HitMaterial != null)
+        {
+            foreach (HitEffect effect in hitEffects)
+            {
+                effect.sprite.sharedMaterial = HitMaterial;
+            }
+        }
+
+        yield return new WaitForSeconds(HitDuration);
+
+        foreach (HitEffect effect in hitEffects)
+        {
+            effect.sprite.sharedMaterial = effect.OriginMat;
+        }
+    }
+
+    public IEnumerator OnIFrame()
+    {
+        rb.excludeLayers |= IgnoreLayer;
+        yield return new WaitForSeconds(IFrameDuration);
+        rb.excludeLayers &= ~IgnoreLayer;
     }
 }

@@ -68,7 +68,7 @@ public class Projectile : Core, IPooledObject
 
         if (TryGetHit(moveDistance, out Collider2D hitCollider))
         {
-            // ส่ง Collider กลับไปให้คนยิง (Player หรือ Enemy) เป็นคนคำนวณดาเมจ
+            // ส่ง Collider กลับไปให้คนยิง (Player หรือ Monster) เป็นคนคำนวณดาเมจ
             onHitCallback?.Invoke(hitCollider);
             Despawn();
             return;

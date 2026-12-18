@@ -83,6 +83,24 @@ MonoBehaviour:
     m_LigatureSubstitutionRecords:
     - m_ComponentGlyphIDs: 2d01000023020000
       m_LigatureGlyphID: 305
+    - m_ComponentGlyphIDs: f101000031020000f2010000
+      m_LigatureGlyphID: 508
+    - m_ComponentGlyphIDs: f201000031020000f3010000
+      m_LigatureGlyphID: 510
+    - m_ComponentGlyphIDs: f201000031020000f7010000
+      m_LigatureGlyphID: 512
+    - m_ComponentGlyphIDs: f601000031020000f7010000
+      m_LigatureGlyphID: 514
+    - m_ComponentGlyphIDs: f401000031020000f7010000
+      m_LigatureGlyphID: 513
+    - m_ComponentGlyphIDs: f001000031020000f1010000
+      m_LigatureGlyphID: 506
+    - m_ComponentGlyphIDs: f001000031020000f2010000
+      m_LigatureGlyphID: 507
+    - m_ComponentGlyphIDs: f001000031020000f3010000
+      m_LigatureGlyphID: 509
+    - m_ComponentGlyphIDs: f001000031020000f7010000
+      m_LigatureGlyphID: 511
     m_GlyphPairAdjustmentRecords:
     - m_FirstAdjustmentRecord:
         m_GlyphIndex: 4
@@ -41904,6 +41922,51 @@ MonoBehaviour:
           m_XAdvance: 0
           m_YAdvance: 0
       m_FeatureLookupFlags: 492650271
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 502
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -8.55
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 550
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 1959698735
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 499
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -4.05
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 550
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 1959698735
+    - m_FirstAdjustmentRecord:
+        m_GlyphIndex: 500
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: -2.25
+          m_YAdvance: 0
+      m_SecondAdjustmentRecord:
+        m_GlyphIndex: 550
+        m_GlyphValueRecord:
+          m_XPlacement: 0
+          m_YPlacement: 0
+          m_XAdvance: 0
+          m_YAdvance: 0
+      m_FeatureLookupFlags: 1959698735
     m_MarkToBaseAdjustmentRecords: []
     m_MarkToMarkAdjustmentRecords: []
   m_ShouldReimportFontFeatures: 0

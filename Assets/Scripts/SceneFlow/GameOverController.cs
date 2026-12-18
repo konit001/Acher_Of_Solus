@@ -45,9 +45,9 @@ public class GameOverController : MonoBehaviour
     {
         Time.timeScale = 1f;
 
-        if (FadeManager.instance != null)
+        if (LoadingManager.instance != null)
         {
-            FadeManager.instance.LoadSceneWithFade(sceneName);
+            LoadingManager.instance.LoadSceneWithFade(sceneName);
             return;
         }
         SceneManager.LoadScene(sceneName);

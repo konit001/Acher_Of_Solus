@@ -148,6 +148,7 @@ GameObject:
   - component: {fileID: 5118916827732373408}
   - component: {fileID: 249330686739613931}
   - component: {fileID: 8950042535808016829}
+  - component: {fileID: 5762563961202128367}
   m_Layer: 5
   m_Name: Tasks Slot
   m_TagString: Untagged
@@ -203,7 +204,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -5177388603050735206, guid: 8884154dfe85442a3a3578be807dbcdf, type: 3}
+  m_Sprite: {fileID: -729382939, guid: 1f010a0f6786dc440985f0e1ec1b9886, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -212,4 +213,19 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 2.7
+  m_PixelsPerUnitMultiplier: 0.85
+--- !u!114 &5762563961202128367
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7812734255592053840}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ed6cabde2199cb419d9a145f568c276, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TasksSlot
+  NameText: {fileID: 6646152487990032441}
+  Item: {fileID: 0}
+  slotIndex: 0
